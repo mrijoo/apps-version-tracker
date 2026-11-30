@@ -1,6 +1,6 @@
 # Software Versions
 
-> Last updated: 2026-11-30T05:13:47.646Z
+> Last updated: 2026-11-30T17:50:19.305Z
 > Max versions tracked per software: undefined
 
 ## Languages
@@ -50,7 +50,7 @@
 |----------|----------------|----------------|----------|
 | Laravel | 13.44.1 | 994 | [Website](https://laravel.com) |
 | Next.js | 16.4.6 | 387 | [Website](https://nextjs.org) |
-| Nuxt | 4.7.0 | 212 | [Website](https://nuxt.com) |
+| Nuxt | 4.7.1 | 213 | [Website](https://nuxt.com) |
 | Vue.js | 3.5.46 | 165 | [Website](https://vuejs.org) |
 | React | 19.3.1 | 132 | [Website](https://react.dev) |
 | Svelte | svelte@5.59.2 | 379 | [Website](https://svelte.dev) |
