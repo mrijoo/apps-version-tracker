@@ -1,6 +1,6 @@
 # Software Versions
 
-> Last updated: 2026-12-01T08:09:52.367Z
+> Last updated: 2026-12-02T09:47:53.473Z
 > Max versions tracked per software: undefined
 
 ## Languages
@@ -41,14 +41,14 @@
 | Composer | 2.11.3 | 233 | [Website](https://getcomposer.org) |
 | npm | 12.2.3 | 967 | [Website](https://www.npmjs.com) |
 | Yarn | 2019-08-16 | 74 | [Website](https://yarnpkg.com) |
-| pnpm | 12.25.1 | 901 | [Website](https://pnpm.io) |
+| pnpm | 12.26.0 | 902 | [Website](https://pnpm.io) |
 | Bun | bun-v0.8.1 | 219 | [Website](https://bun.sh) |
 
 ## Frameworks
 
 | Software | Latest Version | Total Versions | Downloads |
 |----------|----------------|----------------|----------|
-| Laravel | 13.44.1 | 994 | [Website](https://laravel.com) |
+| Laravel | 13.45.0 | 996 | [Website](https://laravel.com) |
 | Next.js | 16.4.6 | 387 | [Website](https://nextjs.org) |
 | Nuxt | 4.7.1 | 213 | [Website](https://nuxt.com) |
 | Vue.js | 3.5.46 | 165 | [Website](https://vuejs.org) |
