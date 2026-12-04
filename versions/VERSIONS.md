@@ -1,6 +1,6 @@
 # Software Versions
 
-> Last updated: 2026-12-04T09:23:42.810Z
+> Last updated: 2026-12-04T20:05:33.726Z
 > Max versions tracked per software: undefined
 
 ## Languages
@@ -23,7 +23,7 @@
 | MySQL | 26.10.0 | 459 | [Website](https://www.mysql.com) |
 | MariaDB | 13.2.1 | 459 | [Website](https://mariadb.org) |
 | MongoDB | 9.0.8 | 557 | [Website](https://www.mongodb.com) |
-| Redis | 8.12.0 | 138 | [Website](https://redis.io) |
+| Redis | 8.12.1 | 144 | [Website](https://redis.io) |
 | pgAdmin | 9.19 | 121 | [Website](https://www.pgadmin.org) |
 | phpMyAdmin | 5.2.3 | 312 | [Website](https://www.phpmyadmin.net) |
 
@@ -41,7 +41,7 @@
 | Composer | 2.11.3 | 233 | [Website](https://getcomposer.org) |
 | npm | 12.2.3 | 967 | [Website](https://www.npmjs.com) |
 | Yarn | 2019-08-16 | 74 | [Website](https://yarnpkg.com) |
-| pnpm | 12.26.0 | 902 | [Website](https://pnpm.io) |
+| pnpm | 12.27.0 | 903 | [Website](https://pnpm.io) |
 | Bun | bun-v0.8.1 | 219 | [Website](https://bun.sh) |
 
 ## Frameworks
