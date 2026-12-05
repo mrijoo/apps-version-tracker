@@ -1,6 +1,6 @@
 # Software Versions
 
-> Last updated: 2026-12-05T14:55:55.429Z
+> Last updated: 2026-12-05T23:38:09.572Z
 > Max versions tracked per software: undefined
 
 ## Languages
