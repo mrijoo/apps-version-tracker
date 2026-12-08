@@ -1,6 +1,6 @@
 # Software Versions
 
-> Last updated: 2026-12-08T05:55:20.263Z
+> Last updated: 2026-12-08T17:28:29.791Z
 > Max versions tracked per software: undefined
 
 ## Languages
@@ -9,8 +9,8 @@
 |----------|----------------|----------------|----------|
 | PHP | 8.6.0 | 563 | [Website](https://www.php.net) |
 | Node.js | 27.0.0-alpha.0.2.0 | 886 | [Website](https://nodejs.org) |
-| Go | 1.27.4 | 371 | [Website](https://go.dev) |
-| Python | 3.15.2 | 274 | [Website](https://www.python.org) |
+| Go | 1.27.5 | 373 | [Website](https://go.dev) |
+| Python | 3.15.3 | 276 | [Website](https://www.python.org) |
 | Ruby | 3.4.13 | 174 | [Website](https://www.ruby-lang.org) |
 | Rust | 1.100.1 | 158 | [Website](https://www.rust-lang.org) |
 | Java (Eclipse Temurin) | jdk8u422-b05.1 | 143 | [Website](https://adoptium.net) |
@@ -23,7 +23,7 @@
 | MySQL | 26.10.0 | 459 | [Website](https://www.mysql.com) |
 | MariaDB | 13.2.1 | 459 | [Website](https://mariadb.org) |
 | MongoDB | 9.0.8 | 557 | [Website](https://www.mongodb.com) |
-| Redis | 8.12.1 | 144 | [Website](https://redis.io) |
+| Redis | 8.12.2 | 150 | [Website](https://redis.io) |
 | pgAdmin | 9.19 | 121 | [Website](https://www.pgadmin.org) |
 | phpMyAdmin | 5.2.3 | 312 | [Website](https://www.phpmyadmin.net) |
 
@@ -48,7 +48,7 @@
 
 | Software | Latest Version | Total Versions | Downloads |
 |----------|----------------|----------------|----------|
-| Laravel | 13.45.0 | 996 | [Website](https://laravel.com) |
+| Laravel | 13.46.0 | 998 | [Website](https://laravel.com) |
 | Next.js | 16.5.0 | 388 | [Website](https://nextjs.org) |
 | Nuxt | 4.7.1 | 213 | [Website](https://nuxt.com) |
 | Vue.js | 3.5.47 | 166 | [Website](https://vuejs.org) |
