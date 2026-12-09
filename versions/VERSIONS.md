@@ -1,6 +1,6 @@
 # Software Versions
 
-> Last updated: 2026-12-08T17:28:29.791Z
+> Last updated: 2026-12-09T03:03:44.779Z
 > Max versions tracked per software: undefined
 
 ## Languages
@@ -22,7 +22,7 @@
 | PostgreSQL | 19.0 | 178 | [Website](https://www.postgresql.org) |
 | MySQL | 26.10.0 | 459 | [Website](https://www.mysql.com) |
 | MariaDB | 13.2.1 | 459 | [Website](https://mariadb.org) |
-| MongoDB | 9.0.8 | 557 | [Website](https://www.mongodb.com) |
+| MongoDB | 9.0.9 | 559 | [Website](https://www.mongodb.com) |
 | Redis | 8.12.2 | 150 | [Website](https://redis.io) |
 | pgAdmin | 9.19 | 121 | [Website](https://www.pgadmin.org) |
 | phpMyAdmin | 5.2.3 | 312 | [Website](https://www.phpmyadmin.net) |
