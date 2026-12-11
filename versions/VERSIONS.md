@@ -1,6 +1,6 @@
 # Software Versions
 
-> Last updated: 2026-12-10T12:07:08.216Z
+> Last updated: 2026-12-11T08:44:40.282Z
 > Max versions tracked per software: undefined
 
 ## Languages
@@ -24,7 +24,7 @@
 | MariaDB | 13.2.1 | 459 | [Website](https://mariadb.org) |
 | MongoDB | 9.0.9 | 559 | [Website](https://www.mongodb.com) |
 | Redis | 8.12.2 | 150 | [Website](https://redis.io) |
-| pgAdmin | 9.19 | 121 | [Website](https://www.pgadmin.org) |
+| pgAdmin | 9.20 | 122 | [Website](https://www.pgadmin.org) |
 | phpMyAdmin | 5.2.3 | 312 | [Website](https://www.phpmyadmin.net) |
 
 ## Web Servers
@@ -41,15 +41,15 @@
 | Composer | 2.11.4 | 235 | [Website](https://getcomposer.org) |
 | npm | 12.2.3 | 967 | [Website](https://www.npmjs.com) |
 | Yarn | 2019-08-16 | 74 | [Website](https://yarnpkg.com) |
-| pnpm | 12.29.0 | 905 | [Website](https://pnpm.io) |
+| pnpm | 12.29.0 | 907 | [Website](https://pnpm.io) |
 | Bun | bun-v0.8.1 | 219 | [Website](https://bun.sh) |
 
 ## Frameworks
 
 | Software | Latest Version | Total Versions | Downloads |
 |----------|----------------|----------------|----------|
-| Laravel | 13.46.0 | 998 | [Website](https://laravel.com) |
-| Next.js | 16.5.0 | 388 | [Website](https://nextjs.org) |
+| Laravel | 13.46.0 | 999 | [Website](https://laravel.com) |
+| Next.js | 16.5.1 | 389 | [Website](https://nextjs.org) |
 | Nuxt | 4.7.1 | 213 | [Website](https://nuxt.com) |
 | Vue.js | 3.5.47 | 166 | [Website](https://vuejs.org) |
 | React | 19.3.1 | 132 | [Website](https://react.dev) |
@@ -59,7 +59,7 @@
 
 | Software | Latest Version | Total Versions | Downloads |
 |----------|----------------|----------------|----------|
-| Docker | 28.5.2 | 213 | [Website](https://www.docker.com) |
+| Docker | 28.5.2 | 214 | [Website](https://www.docker.com) |
 | Git | 2.56.1 | 412 | [Website](https://git-scm.com) |
 
 ---
