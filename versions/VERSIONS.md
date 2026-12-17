@@ -1,15 +1,15 @@
 # Software Versions
 
-> Last updated: 2026-12-17T12:06:11.247Z
+> Last updated: 2026-12-17T21:38:11.048Z
 > Max versions tracked per software: undefined
 
 ## Languages
 
 | Software | Latest Version | Total Versions | Downloads |
 |----------|----------------|----------------|----------|
-| PHP | 8.6.0 | 563 | [Website](https://www.php.net) |
-| Node.js | 27.0.0-alpha.0.3.0 | 890 | [Website](https://nodejs.org) |
-| Go | 1.27.5 | 373 | [Website](https://go.dev) |
+| PHP | 8.6.1 | 566 | [Website](https://www.php.net) |
+| Node.js | 27.0.0-alpha.0.4.0 | 892 | [Website](https://nodejs.org) |
+| Go | 1.28rc1 | 374 | [Website](https://go.dev) |
 | Python | 3.15.3 | 276 | [Website](https://www.python.org) |
 | Ruby | 3.4.13 | 174 | [Website](https://www.ruby-lang.org) |
 | Rust | 1.100.1 | 158 | [Website](https://www.rust-lang.org) |
@@ -49,7 +49,7 @@
 | Software | Latest Version | Total Versions | Downloads |
 |----------|----------------|----------------|----------|
 | Laravel | 13.48.0 | 1001 | [Website](https://laravel.com) |
-| Next.js | 16.5.2 | 391 | [Website](https://nextjs.org) |
+| Next.js | 16.5.3 | 392 | [Website](https://nextjs.org) |
 | Nuxt | 4.7.1 | 213 | [Website](https://nuxt.com) |
 | Vue.js | 3.5.47 | 166 | [Website](https://vuejs.org) |
 | React | 19.3.1 | 132 | [Website](https://react.dev) |
