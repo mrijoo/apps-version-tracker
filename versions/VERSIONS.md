@@ -1,6 +1,6 @@
 # Software Versions
 
-> Last updated: 2026-12-18T21:26:42.399Z
+> Last updated: 2026-12-19T03:11:41.036Z
 > Max versions tracked per software: undefined
 
 ## Languages
@@ -42,7 +42,7 @@
 | npm | 12.2.3 | 967 | [Website](https://www.npmjs.com) |
 | Yarn | 2019-08-16 | 74 | [Website](https://yarnpkg.com) |
 | pnpm | 12.30.1 | 909 | [Website](https://pnpm.io) |
-| Bun | bun-v0.8.1 | 219 | [Website](https://bun.sh) |
+| Bun | bun-v0.8.1 | 220 | [Website](https://bun.sh) |
 
 ## Frameworks
 
