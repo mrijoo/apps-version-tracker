@@ -1,6 +1,6 @@
 # Software Versions
 
-> Last updated: 2026-12-20T16:32:25.051Z
+> Last updated: 2026-12-20T20:56:05.200Z
 > Max versions tracked per software: undefined
 
 ## Languages
@@ -53,7 +53,7 @@
 | Nuxt | 4.7.1 | 213 | [Website](https://nuxt.com) |
 | Vue.js | 3.5.48 | 167 | [Website](https://vuejs.org) |
 | React | 19.3.1 | 132 | [Website](https://react.dev) |
-| Svelte | svelte@5.62.0 | 385 | [Website](https://svelte.dev) |
+| Svelte | svelte@5.63.0 | 386 | [Website](https://svelte.dev) |
 
 ## DevOps
 
