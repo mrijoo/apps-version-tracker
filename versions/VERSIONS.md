@@ -1,6 +1,6 @@
 # Software Versions
 
-> Last updated: 2026-12-21T13:51:12.684Z
+> Last updated: 2026-12-21T23:55:50.009Z
 > Max versions tracked per software: undefined
 
 ## Languages
@@ -60,7 +60,7 @@
 | Software | Latest Version | Total Versions | Downloads |
 |----------|----------------|----------------|----------|
 | Docker | 28.5.2 | 214 | [Website](https://www.docker.com) |
-| Git | 2.56.1 | 412 | [Website](https://git-scm.com) |
+| Git | 2.98.0 | 413 | [Website](https://git-scm.com) |
 
 ---
 
