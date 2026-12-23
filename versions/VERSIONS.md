@@ -1,6 +1,6 @@
 # Software Versions
 
-> Last updated: 2026-12-23T12:53:53.706Z
+> Last updated: 2026-12-23T22:25:57.097Z
 > Max versions tracked per software: undefined
 
 ## Languages
@@ -8,7 +8,7 @@
 | Software | Latest Version | Total Versions | Downloads |
 |----------|----------------|----------------|----------|
 | PHP | 8.6.1 | 566 | [Website](https://www.php.net) |
-| Node.js | 27.0.0-alpha.0.4.0 | 892 | [Website](https://nodejs.org) |
+| Node.js | 27.0.0-alpha.0.5.0 | 893 | [Website](https://nodejs.org) |
 | Go | 1.28rc1 | 374 | [Website](https://go.dev) |
 | Python | 3.15.3 | 276 | [Website](https://www.python.org) |
 | Ruby | 3.4.13 | 174 | [Website](https://www.ruby-lang.org) |
