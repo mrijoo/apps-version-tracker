@@ -1,6 +1,6 @@
 # Software Versions
 
-> Last updated: 2026-12-24T12:58:41.272Z
+> Last updated: 2026-12-24T22:21:11.726Z
 > Max versions tracked per software: undefined
 
 ## Languages
@@ -12,7 +12,7 @@
 | Go | 1.28rc1 | 374 | [Website](https://go.dev) |
 | Python | 3.15.3 | 276 | [Website](https://www.python.org) |
 | Ruby | 3.4.13 | 174 | [Website](https://www.ruby-lang.org) |
-| Rust | 1.100.1 | 158 | [Website](https://www.rust-lang.org) |
+| Rust | 1.101.0 | 159 | [Website](https://www.rust-lang.org) |
 | Java (Eclipse Temurin) | jdk8u422-b05.1 | 143 | [Website](https://adoptium.net) |
 
 ## Databases
