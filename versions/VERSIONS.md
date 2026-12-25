@@ -1,6 +1,6 @@
 # Software Versions
 
-> Last updated: 2026-12-24T22:21:11.726Z
+> Last updated: 2026-12-25T03:55:18.840Z
 > Max versions tracked per software: undefined
 
 ## Languages
@@ -41,7 +41,7 @@
 | Composer | 2.11.4 | 235 | [Website](https://getcomposer.org) |
 | npm | 12.2.3 | 967 | [Website](https://www.npmjs.com) |
 | Yarn | 2019-08-16 | 74 | [Website](https://yarnpkg.com) |
-| pnpm | 12.30.1 | 909 | [Website](https://pnpm.io) |
+| pnpm | 12.31.0 | 910 | [Website](https://pnpm.io) |
 | Bun | bun-v0.8.1 | 220 | [Website](https://bun.sh) |
 
 ## Frameworks
