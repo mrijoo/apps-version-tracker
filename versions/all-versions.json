@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T04:13:42.798Z",
+  "last_updated": "2026-12-30T13:26:14.404Z",
   "incremental_mode": true,
   "software": {
     "Languages": {
@@ -18838,7 +18838,7 @@
         ],
         "total_versions": 566,
         "new_versions_count": 0,
-        "fetched_at": "2026-12-30T04:13:43.232Z"
+        "fetched_at": "2026-12-30T13:26:14.709Z"
       },
       "Node.js": {
         "website": "https://nodejs.org",
@@ -69099,7 +69099,7 @@
             ]
           }
         },
-        "fetched_at": "2026-12-30T04:13:44.122Z"
+        "fetched_at": "2026-12-30T13:26:15.032Z"
       },
       "Go": {
         "website": "https://go.dev",
@@ -125663,7 +125663,7 @@
           }
         ],
         "total_versions": 374,
-        "fetched_at": "2026-12-30T04:13:44.703Z"
+        "fetched_at": "2026-12-30T13:26:15.665Z"
       },
       "Python": {
         "website": "https://www.python.org",
@@ -135787,7 +135787,7 @@
         ],
         "total_versions": 276,
         "new_versions_count": 0,
-        "fetched_at": "2026-12-30T04:13:45.147Z"
+        "fetched_at": "2026-12-30T13:26:16.124Z"
       },
       "Ruby": {
         "website": "https://www.ruby-lang.org",
@@ -140842,7 +140842,7 @@
         ],
         "total_versions": 174,
         "new_versions_count": 0,
-        "fetched_at": "2026-12-30T04:13:45.576Z"
+        "fetched_at": "2026-12-30T13:26:16.625Z"
       },
       "Rust": {
         "website": "https://www.rust-lang.org",
@@ -147040,7 +147040,7 @@
         ],
         "total_versions": 159,
         "new_versions_count": 0,
-        "fetched_at": "2026-12-30T04:13:46.353Z"
+        "fetched_at": "2026-12-30T13:26:17.308Z"
       },
       "Java (Eclipse Temurin)": {
         "website": "https://adoptium.net",
@@ -317713,7 +317713,7 @@
         ],
         "total_versions": 143,
         "download_page": "https://adoptium.net/temurin/releases/",
-        "fetched_at": "2026-12-30T04:15:51.051Z"
+        "fetched_at": "2026-12-30T13:28:28.153Z"
       }
     },
     "Databases": {
@@ -325648,7 +325648,7 @@
         ],
         "total_versions": 178,
         "new_versions_count": 0,
-        "fetched_at": "2026-12-30T04:15:51.496Z"
+        "fetched_at": "2026-12-30T13:28:28.584Z"
       },
       "MySQL": {
         "website": "https://www.mysql.com",
@@ -337780,7 +337780,7 @@
         ],
         "total_versions": 459,
         "new_versions_count": 0,
-        "fetched_at": "2026-12-30T04:15:52.485Z"
+        "fetched_at": "2026-12-30T13:28:29.624Z"
       },
       "MariaDB": {
         "website": "https://mariadb.org",
@@ -351398,7 +351398,7 @@
         ],
         "total_versions": 459,
         "new_versions_count": 0,
-        "fetched_at": "2026-12-30T04:15:54.094Z"
+        "fetched_at": "2026-12-30T13:28:31.325Z"
       },
       "MongoDB": {
         "website": "https://www.mongodb.com",
@@ -370302,7 +370302,7 @@
         ],
         "total_versions": 559,
         "new_versions_count": 0,
-        "fetched_at": "2026-12-30T04:15:54.559Z"
+        "fetched_at": "2026-12-30T13:28:31.755Z"
       },
       "Redis": {
         "website": "https://redis.io",
@@ -373745,7 +373745,7 @@
         "new_versions_count": 0,
         "download_page": "https://redis.io/download/",
         "windows_builds_source": "https://github.com/redis-windows/redis-windows",
-        "fetched_at": "2026-12-30T04:15:55.678Z"
+        "fetched_at": "2026-12-30T13:28:32.767Z"
       },
       "pgAdmin": {
         "website": "https://www.pgadmin.org",
@@ -377152,7 +377152,7 @@
         ],
         "total_versions": 122,
         "new_versions_count": 0,
-        "fetched_at": "2026-12-30T04:15:56.136Z"
+        "fetched_at": "2026-12-30T13:28:33.198Z"
       },
       "phpMyAdmin": {
         "website": "https://www.phpmyadmin.net",
@@ -377305,7 +377305,9 @@
                 {
                   "name": "phpMyAdmin-5.1.4-all-languages.tar.gz",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/5.1.4/phpMyAdmin-5.1.4-all-languages.tar.gz",
-                  "type": "tarball"
+                  "type": "tarball",
+                  "size_bytes": 12426315,
+                  "size": "11.85 MB"
                 }
               ]
             },
@@ -377765,7 +377767,9 @@
                 {
                   "name": "phpMyAdmin-4.9.3-all-languages.tar.gz",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/4.9.3/phpMyAdmin-4.9.3-all-languages.tar.gz",
-                  "type": "tarball"
+                  "type": "tarball",
+                  "size_bytes": 10142817,
+                  "size": "9.67 MB"
                 }
               ]
             },
@@ -377856,9 +377860,7 @@
                 {
                   "name": "phpMyAdmin-4.9.0-all-languages.zip",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/4.9.0/phpMyAdmin-4.9.0-all-languages.zip",
-                  "type": "zip",
-                  "size_bytes": 11048750,
-                  "size": "10.54 MB"
+                  "type": "zip"
                 },
                 {
                   "name": "phpMyAdmin-4.9.0-all-languages.tar.gz",
@@ -378304,7 +378306,9 @@
                 {
                   "name": "phpMyAdmin-4.6.6-all-languages.zip",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/4.6.6/phpMyAdmin-4.6.6-all-languages.zip",
-                  "type": "zip"
+                  "type": "zip",
+                  "size_bytes": 11349727,
+                  "size": "10.82 MB"
                 },
                 {
                   "name": "phpMyAdmin-4.6.6-all-languages.tar.gz",
@@ -378454,9 +378458,7 @@
                 {
                   "name": "phpMyAdmin-4.6.2-all-languages.zip",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/4.6.2/phpMyAdmin-4.6.2-all-languages.zip",
-                  "type": "zip",
-                  "size_bytes": 11219308,
-                  "size": "10.70 MB"
+                  "type": "zip"
                 },
                 {
                   "name": "phpMyAdmin-4.6.2-all-languages.tar.gz",
@@ -378584,7 +378586,9 @@
                 {
                   "name": "phpMyAdmin-4.5.4.1-all-languages.zip",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/4.5.4.1/phpMyAdmin-4.5.4.1-all-languages.zip",
-                  "type": "zip"
+                  "type": "zip",
+                  "size_bytes": 10503625,
+                  "size": "10.02 MB"
                 },
                 {
                   "name": "phpMyAdmin-4.5.4.1-all-languages.tar.gz",
@@ -379380,9 +379384,7 @@
                 {
                   "name": "phpMyAdmin-4.4.3-all-languages.zip",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/4.4.3/phpMyAdmin-4.4.3-all-languages.zip",
-                  "type": "zip",
-                  "size_bytes": 10071249,
-                  "size": "9.60 MB"
+                  "type": "zip"
                 },
                 {
                   "name": "phpMyAdmin-4.4.3-all-languages.tar.gz",
@@ -380048,9 +380050,7 @@
                 {
                   "name": "phpMyAdmin-4.2.11-all-languages.zip",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/4.2.11/phpMyAdmin-4.2.11-all-languages.zip",
-                  "type": "zip",
-                  "size_bytes": 9302057,
-                  "size": "8.87 MB"
+                  "type": "zip"
                 },
                 {
                   "name": "phpMyAdmin-4.2.11-all-languages.tar.gz",
@@ -380982,9 +380982,7 @@
                 {
                   "name": "phpMyAdmin-4.1.0-all-languages.zip",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/4.1.0/phpMyAdmin-4.1.0-all-languages.zip",
-                  "type": "zip",
-                  "size_bytes": 8365425,
-                  "size": "7.98 MB"
+                  "type": "zip"
                 },
                 {
                   "name": "phpMyAdmin-4.1.0-all-languages.tar.gz",
@@ -381439,7 +381437,9 @@
                 {
                   "name": "phpMyAdmin-4.0.10.2-all-languages.tar.gz",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/4.0.10.2/phpMyAdmin-4.0.10.2-all-languages.tar.gz",
-                  "type": "tarball"
+                  "type": "tarball",
+                  "size_bytes": 7940294,
+                  "size": "7.57 MB"
                 }
               ]
             },
@@ -381643,7 +381643,9 @@
                 {
                   "name": "phpMyAdmin-4.0.4.2-all-languages.tar.gz",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/4.0.4.2/phpMyAdmin-4.0.4.2-all-languages.tar.gz",
-                  "type": "tarball"
+                  "type": "tarball",
+                  "size_bytes": 7330905,
+                  "size": "6.99 MB"
                 }
               ]
             },
@@ -381743,7 +381745,9 @@
                 {
                   "name": "phpMyAdmin-4.0.2-all-languages.tar.gz",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/4.0.2/phpMyAdmin-4.0.2-all-languages.tar.gz",
-                  "type": "tarball"
+                  "type": "tarball",
+                  "size_bytes": 7398571,
+                  "size": "7.06 MB"
                 }
               ]
             },
@@ -381793,7 +381797,9 @@
                 {
                   "name": "phpMyAdmin-4.0.0-all-languages.tar.gz",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/4.0.0/phpMyAdmin-4.0.0-all-languages.tar.gz",
-                  "type": "tarball"
+                  "type": "tarball",
+                  "size_bytes": 7393223,
+                  "size": "7.05 MB"
                 }
               ]
             },
@@ -381817,7 +381823,9 @@
                 {
                   "name": "phpMyAdmin-3.5.8.2-all-languages.tar.gz",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/3.5.8.2/phpMyAdmin-3.5.8.2-all-languages.tar.gz",
-                  "type": "tarball"
+                  "type": "tarball",
+                  "size_bytes": 6367485,
+                  "size": "6.07 MB"
                 }
               ]
             },
@@ -381915,9 +381923,7 @@
                 {
                   "name": "phpMyAdmin-3.5.6-all-languages.tar.gz",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/3.5.6/phpMyAdmin-3.5.6-all-languages.tar.gz",
-                  "type": "tarball",
-                  "size_bytes": 6289645,
-                  "size": "6.00 MB"
+                  "type": "tarball"
                 }
               ]
             },
@@ -382451,7 +382457,9 @@
                 {
                   "name": "phpMyAdmin-3.4.3.1-all-languages.tar.gz",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/3.4.3.1/phpMyAdmin-3.4.3.1-all-languages.tar.gz",
-                  "type": "tarball"
+                  "type": "tarball",
+                  "size_bytes": 6109877,
+                  "size": "5.83 MB"
                 }
               ]
             },
@@ -382860,9 +382868,7 @@
                 {
                   "name": "phpMyAdmin-3.3.6-all-languages.zip",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/3.3.6/phpMyAdmin-3.3.6-all-languages.zip",
-                  "type": "zip",
-                  "size_bytes": 5065077,
-                  "size": "4.83 MB"
+                  "type": "zip"
                 },
                 {
                   "name": "phpMyAdmin-3.3.6-all-languages.tar.gz",
@@ -382884,9 +382890,7 @@
                 {
                   "name": "phpMyAdmin-3.3.5.1-all-languages.zip",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/3.3.5.1/phpMyAdmin-3.3.5.1-all-languages.zip",
-                  "type": "zip",
-                  "size_bytes": 5068624,
-                  "size": "4.83 MB"
+                  "type": "zip"
                 },
                 {
                   "name": "phpMyAdmin-3.3.5.1-all-languages.tar.gz",
@@ -383436,9 +383440,7 @@
                 {
                   "name": "phpMyAdmin-2.11.11.3-all-languages.zip",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/2.11.11.3/phpMyAdmin-2.11.11.3-all-languages.zip",
-                  "type": "zip",
-                  "size_bytes": 4479904,
-                  "size": "4.27 MB"
+                  "type": "zip"
                 },
                 {
                   "name": "phpMyAdmin-2.11.11.3-all-languages.tar.gz",
@@ -383462,9 +383464,7 @@
                 {
                   "name": "phpMyAdmin-2.11.11.2-all-languages.zip",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/2.11.11.2/phpMyAdmin-2.11.11.2-all-languages.zip",
-                  "type": "zip",
-                  "size_bytes": 4479817,
-                  "size": "4.27 MB"
+                  "type": "zip"
                 },
                 {
                   "name": "phpMyAdmin-2.11.11.2-all-languages.tar.gz",
@@ -383488,9 +383488,7 @@
                 {
                   "name": "phpMyAdmin-2.11.11.1-all-languages.zip",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/2.11.11.1/phpMyAdmin-2.11.11.1-all-languages.zip",
-                  "type": "zip",
-                  "size_bytes": 4483897,
-                  "size": "4.28 MB"
+                  "type": "zip"
                 },
                 {
                   "name": "phpMyAdmin-2.11.11.1-all-languages.tar.gz",
@@ -383512,9 +383510,7 @@
                 {
                   "name": "phpMyAdmin-2.11.11-all-languages.zip",
                   "download_url": "https://files.phpmyadmin.net/phpMyAdmin/2.11.11/phpMyAdmin-2.11.11-all-languages.zip",
-                  "type": "zip",
-                  "size_bytes": 4481017,
-                  "size": "4.27 MB"
+                  "type": "zip"
                 },
                 {
                   "name": "phpMyAdmin-2.11.11-all-languages.tar.gz",
@@ -384745,7 +384741,7 @@
         "total_versions": 312,
         "new_versions_count": 312,
         "download_page": "https://www.phpmyadmin.net/downloads/",
-        "fetched_at": "2026-12-30T04:16:31.551Z"
+        "fetched_at": "2026-12-30T13:29:01.843Z"
       }
     },
     "Web Servers": {
@@ -402437,7 +402433,7 @@
         ],
         "total_versions": 606,
         "new_versions_count": 0,
-        "fetched_at": "2026-12-30T04:16:32.109Z"
+        "fetched_at": "2026-12-30T13:29:02.451Z"
       },
       "Apache HTTP Server": {
         "website": "https://httpd.apache.org",
@@ -407099,7 +407095,7 @@
         ],
         "total_versions": 218,
         "new_versions_count": 0,
-        "fetched_at": "2026-12-30T04:16:33.555Z"
+        "fetched_at": "2026-12-30T13:29:03.915Z"
       }
     },
     "Package Managers": {
@@ -412307,7 +412303,7 @@
         ],
         "total_versions": 235,
         "new_versions_count": 0,
-        "fetched_at": "2026-12-30T04:16:34.422Z"
+        "fetched_at": "2026-12-30T13:29:04.700Z"
       },
       "npm": {
         "website": "https://www.npmjs.com",
@@ -421028,7 +421024,7 @@
         "total_versions": 967,
         "new_versions_count": 0,
         "install_command": "npm install -g npm@latest",
-        "fetched_at": "2026-12-30T04:16:34.997Z"
+        "fetched_at": "2026-12-30T13:29:05.253Z"
       },
       "Yarn": {
         "website": "https://yarnpkg.com",
@@ -421825,7 +421821,7 @@
         "total_versions": 74,
         "new_versions_count": 0,
         "install_command": "corepack enable && yarn set version stable",
-        "fetched_at": "2026-12-30T04:16:35.597Z"
+        "fetched_at": "2026-12-30T13:29:05.902Z"
       },
       "pnpm": {
         "website": "https://pnpm.io",
@@ -458416,7 +458412,7 @@
         "total_versions": 910,
         "new_versions_count": 0,
         "install_command": "npm install -g pnpm",
-        "fetched_at": "2026-12-30T04:16:37.253Z"
+        "fetched_at": "2026-12-30T13:29:07.362Z"
       },
       "Bun": {
         "website": "https://bun.sh",
@@ -485601,7 +485597,7 @@
         "total_versions": 220,
         "new_versions_count": 0,
         "install_command": "curl -fsSL https://bun.sh/install | bash",
-        "fetched_at": "2026-12-30T04:16:38.796Z"
+        "fetched_at": "2026-12-30T13:29:09.097Z"
       }
     },
     "Frameworks": {
@@ -494657,7 +494653,7 @@
         "total_versions": 1004,
         "new_versions_count": 0,
         "install_command": "composer create-project laravel/laravel example-app",
-        "fetched_at": "2026-12-30T04:16:39.414Z"
+        "fetched_at": "2026-12-30T13:29:09.771Z"
       },
       "Next.js": {
         "website": "https://nextjs.org",
@@ -498203,7 +498199,7 @@
         "total_versions": 392,
         "new_versions_count": 0,
         "install_command": "npx create-next-app@latest",
-        "fetched_at": "2026-12-30T04:16:40.544Z"
+        "fetched_at": "2026-12-30T13:29:10.852Z"
       },
       "Nuxt": {
         "website": "https://nuxt.com",
@@ -500138,7 +500134,7 @@
         "total_versions": 213,
         "new_versions_count": 0,
         "install_command": "npx nuxi@latest init <project-name>",
-        "fetched_at": "2026-12-30T04:16:41.268Z"
+        "fetched_at": "2026-12-30T13:29:11.688Z"
       },
       "Vue.js": {
         "website": "https://vuejs.org",
@@ -501659,7 +501655,7 @@
         "total_versions": 167,
         "new_versions_count": 0,
         "install_command": "npm create vue@latest",
-        "fetched_at": "2026-12-30T04:16:41.800Z"
+        "fetched_at": "2026-12-30T13:29:12.399Z"
       },
       "React": {
         "website": "https://react.dev",
@@ -505062,7 +505058,7 @@
         "total_versions": 132,
         "new_versions_count": 0,
         "install_command": "npm install react react-dom",
-        "fetched_at": "2026-12-30T04:16:42.943Z"
+        "fetched_at": "2026-12-30T13:29:13.294Z"
       },
       "Svelte": {
         "website": "https://svelte.dev",
@@ -508563,7 +508559,7 @@
         "total_versions": 387,
         "new_versions_count": 0,
         "install_command": "npx sv create my-app",
-        "fetched_at": "2026-12-30T04:16:43.597Z"
+        "fetched_at": "2026-12-30T13:29:13.869Z"
       }
     },
     "DevOps": {
@@ -517173,7 +517169,7 @@
         ],
         "total_versions": 214,
         "new_versions_count": 0,
-        "fetched_at": "2026-12-30T04:16:44.281Z"
+        "fetched_at": "2026-12-30T13:29:14.743Z"
       },
       "Git": {
         "website": "https://git-scm.com",
@@ -517244,28 +517240,28 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe",
                   "size_bytes": 75244576,
                   "size": "71.76 MB",
-                  "download_count": 4512155
+                  "download_count": 4571667
                 },
                 {
                   "name": "Git-2.56.1.2-arm64.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-arm64.exe",
                   "size_bytes": 72881112,
                   "size": "69.50 MB",
-                  "download_count": 137058
+                  "download_count": 138632
                 },
                 {
                   "name": "PortableGit-2.56.1.2-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/PortableGit-2.56.1.2-64-bit.7z.exe",
                   "size_bytes": 69576064,
                   "size": "66.35 MB",
-                  "download_count": 395153
+                  "download_count": 401419
                 },
                 {
                   "name": "PortableGit-2.56.1.2-arm64.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/PortableGit-2.56.1.2-arm64.7z.exe",
                   "size_bytes": 66947504,
                   "size": "63.85 MB",
-                  "download_count": 19185
+                  "download_count": 19678
                 }
               ],
               "source": []
@@ -517287,28 +517283,28 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.56.0.windows.4/Git-2.56.0.4-64-bit.exe",
                   "size_bytes": 66850032,
                   "size": "63.75 MB",
-                  "download_count": 3290271
+                  "download_count": 3291049
                 },
                 {
                   "name": "Git-2.56.0.4-arm64.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.56.0.windows.4/Git-2.56.0.4-arm64.exe",
                   "size_bytes": 64406136,
                   "size": "61.42 MB",
-                  "download_count": 85712
+                  "download_count": 85719
                 },
                 {
                   "name": "PortableGit-2.56.0.4-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.56.0.windows.4/PortableGit-2.56.0.4-64-bit.7z.exe",
                   "size_bytes": 60087472,
                   "size": "57.30 MB",
-                  "download_count": 237807
+                  "download_count": 238090
                 },
                 {
                   "name": "PortableGit-2.56.0.4-arm64.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.56.0.windows.4/PortableGit-2.56.0.4-arm64.7z.exe",
                   "size_bytes": 59668120,
                   "size": "56.90 MB",
-                  "download_count": 11208
+                  "download_count": 11209
                 }
               ],
               "source": []
@@ -517355,21 +517351,21 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.55.0.windows.5/Git-2.55.0.5-64-bit.exe",
                   "size_bytes": 65343712,
                   "size": "62.32 MB",
-                  "download_count": 6516445
+                  "download_count": 6516692
                 },
                 {
                   "name": "Git-2.55.0.5-arm64.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.55.0.windows.5/Git-2.55.0.5-arm64.exe",
                   "size_bytes": 63259960,
                   "size": "60.33 MB",
-                  "download_count": 135731
+                  "download_count": 135732
                 },
                 {
                   "name": "PortableGit-2.55.0.5-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.55.0.windows.5/PortableGit-2.55.0.5-64-bit.7z.exe",
                   "size_bytes": 58960208,
                   "size": "56.23 MB",
-                  "download_count": 358324
+                  "download_count": 358780
                 },
                 {
                   "name": "PortableGit-2.55.0.5-arm64.7z.exe",
@@ -517423,28 +517419,28 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.54.0.windows.1/Git-2.54.0-64-bit.exe",
                   "size_bytes": 65175776,
                   "size": "62.16 MB",
-                  "download_count": 10424029
+                  "download_count": 10424400
                 },
                 {
                   "name": "Git-2.54.0-arm64.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.54.0.windows.1/Git-2.54.0-arm64.exe",
                   "size_bytes": 63430440,
                   "size": "60.49 MB",
-                  "download_count": 282694
+                  "download_count": 282697
                 },
                 {
                   "name": "PortableGit-2.54.0-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.54.0.windows.1/PortableGit-2.54.0-64-bit.7z.exe",
                   "size_bytes": 58995352,
                   "size": "56.26 MB",
-                  "download_count": 1179313
+                  "download_count": 1179406
                 },
                 {
                   "name": "PortableGit-2.54.0-arm64.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.54.0.windows.1/PortableGit-2.54.0-arm64.7z.exe",
                   "size_bytes": 59757336,
                   "size": "56.99 MB",
-                  "download_count": 83891
+                  "download_count": 83895
                 }
               ],
               "source": []
@@ -517491,14 +517487,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.53.0.windows.3/Git-2.53.0.3-64-bit.exe",
                   "size_bytes": 64557224,
                   "size": "61.57 MB",
-                  "download_count": 2277761
+                  "download_count": 2277955
                 },
                 {
                   "name": "Git-2.53.0.3-arm64.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.53.0.windows.3/Git-2.53.0.3-arm64.exe",
                   "size_bytes": 62851952,
                   "size": "59.94 MB",
-                  "download_count": 28422
+                  "download_count": 28423
                 },
                 {
                   "name": "mingw-w64-clang-aarch64-git-credential-wincred-2.53.0.3-1-any.pkg.tar.xz",
@@ -517589,14 +517585,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.53.0.windows.3/PortableGit-2.53.0.3-64-bit.7z.exe",
                   "size_bytes": 58269480,
                   "size": "55.57 MB",
-                  "download_count": 1378729
+                  "download_count": 1379268
                 },
                 {
                   "name": "PortableGit-2.53.0.3-arm64.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.53.0.windows.3/PortableGit-2.53.0.3-arm64.7z.exe",
                   "size_bytes": 59042984,
                   "size": "56.31 MB",
-                  "download_count": 80854
+                  "download_count": 80866
                 }
               ],
               "source": []
@@ -517643,21 +517639,21 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.52.0.windows.1/Git-2.52.0-64-bit.exe",
                   "size_bytes": 66292520,
                   "size": "63.22 MB",
-                  "download_count": 7539795
+                  "download_count": 7540100
                 },
                 {
                   "name": "Git-2.52.0-arm64.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.52.0.windows.1/Git-2.52.0-arm64.exe",
                   "size_bytes": 64253208,
                   "size": "61.28 MB",
-                  "download_count": 184485
+                  "download_count": 184486
                 },
                 {
                   "name": "PortableGit-2.52.0-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.52.0.windows.1/PortableGit-2.52.0-64-bit.7z.exe",
                   "size_bytes": 60238232,
                   "size": "57.45 MB",
-                  "download_count": 1098779
+                  "download_count": 1100397
                 },
                 {
                   "name": "PortableGit-2.52.0-arm64.7z.exe",
@@ -517711,21 +517707,21 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.51.2.windows.1/Git-2.51.2-64-bit.exe",
                   "size_bytes": 66178528,
                   "size": "63.11 MB",
-                  "download_count": 2430153
+                  "download_count": 2430397
                 },
                 {
                   "name": "Git-2.51.2-arm64.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.51.2.windows.1/Git-2.51.2-arm64.exe",
                   "size_bytes": 64129920,
                   "size": "61.16 MB",
-                  "download_count": 53443
+                  "download_count": 53444
                 },
                 {
                   "name": "PortableGit-2.51.2-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.51.2.windows.1/PortableGit-2.51.2-64-bit.7z.exe",
                   "size_bytes": 60097272,
                   "size": "57.31 MB",
-                  "download_count": 939695
+                  "download_count": 939819
                 },
                 {
                   "name": "PortableGit-2.51.2-arm64.7z.exe",
@@ -517754,21 +517750,21 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.51.1.windows.1/Git-2.51.1-64-bit.exe",
                   "size_bytes": 66165512,
                   "size": "63.10 MB",
-                  "download_count": 2861424
+                  "download_count": 2861432
                 },
                 {
                   "name": "Git-2.51.1-arm64.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.51.1.windows.1/Git-2.51.1-arm64.exe",
                   "size_bytes": 64085640,
                   "size": "61.12 MB",
-                  "download_count": 33088
+                  "download_count": 33089
                 },
                 {
                   "name": "PortableGit-2.51.1-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.51.1.windows.1/PortableGit-2.51.1-64-bit.7z.exe",
                   "size_bytes": 60077912,
                   "size": "57.29 MB",
-                  "download_count": 63304
+                  "download_count": 63308
                 },
                 {
                   "name": "PortableGit-2.51.1-arm64.7z.exe",
@@ -517797,21 +517793,21 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.51.0.windows.2/Git-2.51.0.2-64-bit.exe",
                   "size_bytes": 65895592,
                   "size": "62.84 MB",
-                  "download_count": 2221718
+                  "download_count": 2221903
                 },
                 {
                   "name": "Git-2.51.0.2-arm64.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.51.0.windows.2/Git-2.51.0.2-arm64.exe",
                   "size_bytes": 63779680,
                   "size": "60.83 MB",
-                  "download_count": 44450
+                  "download_count": 44451
                 },
                 {
                   "name": "PortableGit-2.51.0.2-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.51.0.windows.2/PortableGit-2.51.0.2-64-bit.7z.exe",
                   "size_bytes": 60539504,
                   "size": "57.73 MB",
-                  "download_count": 96617
+                  "download_count": 96634
                 },
                 {
                   "name": "PortableGit-2.51.0.2-arm64.7z.exe",
@@ -517865,21 +517861,21 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.50.1.windows.1/Git-2.50.1-32-bit.exe",
                   "size_bytes": 64954592,
                   "size": "61.95 MB",
-                  "download_count": 88799
+                  "download_count": 88800
                 },
                 {
                   "name": "Git-2.50.1-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.50.1.windows.1/Git-2.50.1-64-bit.exe",
                   "size_bytes": 70990944,
                   "size": "67.70 MB",
-                  "download_count": 5363910
+                  "download_count": 5364128
                 },
                 {
                   "name": "Git-2.50.1-arm64.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.50.1.windows.1/Git-2.50.1-arm64.exe",
                   "size_bytes": 69166752,
                   "size": "65.96 MB",
-                  "download_count": 108034
+                  "download_count": 108035
                 },
                 {
                   "name": "PortableGit-2.50.1-32-bit.7z.exe",
@@ -517893,14 +517889,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.50.1.windows.1/PortableGit-2.50.1-64-bit.7z.exe",
                   "size_bytes": 64802008,
                   "size": "61.80 MB",
-                  "download_count": 198238
+                  "download_count": 198248
                 },
                 {
                   "name": "PortableGit-2.50.1-arm64.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.50.1.windows.1/PortableGit-2.50.1-arm64.7z.exe",
                   "size_bytes": 63836848,
                   "size": "60.88 MB",
-                  "download_count": 19970
+                  "download_count": 19971
                 }
               ],
               "source": []
@@ -517922,21 +517918,21 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.50.0.windows.2/Git-2.50.0.2-64-bit.exe",
                   "size_bytes": 70982376,
                   "size": "67.69 MB",
-                  "download_count": 863879
+                  "download_count": 863885
                 },
                 {
                   "name": "Git-2.50.0.2-arm64.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.50.0.windows.2/Git-2.50.0.2-arm64.exe",
                   "size_bytes": 69145160,
                   "size": "65.94 MB",
-                  "download_count": 20787
+                  "download_count": 20788
                 },
                 {
                   "name": "PortableGit-2.50.0.2-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.50.0.windows.2/PortableGit-2.50.0.2-64-bit.7z.exe",
                   "size_bytes": 64797000,
                   "size": "61.80 MB",
-                  "download_count": 49218
+                  "download_count": 49219
                 },
                 {
                   "name": "PortableGit-2.50.0.2-arm64.7z.exe",
@@ -517990,28 +517986,28 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.49.0.windows.1/Git-2.49.0-64-bit.exe",
                   "size_bytes": 70287136,
                   "size": "67.03 MB",
-                  "download_count": 8239723
+                  "download_count": 8239856
                 },
                 {
                   "name": "Git-2.49.0-arm64.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.49.0.windows.1/Git-2.49.0-arm64.exe",
                   "size_bytes": 68640440,
                   "size": "65.46 MB",
-                  "download_count": 143999
+                  "download_count": 144015
                 },
                 {
                   "name": "PortableGit-2.49.0-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.49.0.windows.1/PortableGit-2.49.0-64-bit.7z.exe",
                   "size_bytes": 64145824,
                   "size": "61.17 MB",
-                  "download_count": 419829
+                  "download_count": 419859
                 },
                 {
                   "name": "PortableGit-2.49.0-arm64.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.49.0.windows.1/PortableGit-2.49.0-arm64.7z.exe",
                   "size_bytes": 63430408,
                   "size": "60.49 MB",
-                  "download_count": 39474
+                  "download_count": 39489
                 }
               ],
               "source": []
@@ -518058,35 +518054,35 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.48.1.windows.1/Git-2.48.1-32-bit.exe",
                   "size_bytes": 62864568,
                   "size": "59.95 MB",
-                  "download_count": 322235
+                  "download_count": 322262
                 },
                 {
                   "name": "Git-2.48.1-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.48.1.windows.1/Git-2.48.1-64-bit.exe",
                   "size_bytes": 69544752,
                   "size": "66.32 MB",
-                  "download_count": 3518757
+                  "download_count": 3518806
                 },
                 {
                   "name": "Git-2.48.1-arm64.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.48.1.windows.1/Git-2.48.1-arm64.exe",
                   "size_bytes": 67601816,
                   "size": "64.47 MB",
-                  "download_count": 7269
+                  "download_count": 7270
                 },
                 {
                   "name": "PortableGit-2.48.1-32-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.48.1.windows.1/PortableGit-2.48.1-32-bit.7z.exe",
                   "size_bytes": 57616464,
                   "size": "54.95 MB",
-                  "download_count": 46593
+                  "download_count": 46598
                 },
                 {
                   "name": "PortableGit-2.48.1-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.48.1.windows.1/PortableGit-2.48.1-64-bit.7z.exe",
                   "size_bytes": 63431824,
                   "size": "60.49 MB",
-                  "download_count": 219063
+                  "download_count": 219077
                 },
                 {
                   "name": "PortableGit-2.48.1-arm64.7z.exe",
@@ -518190,21 +518186,21 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.47.1.windows.2/Git-2.47.1.2-32-bit.exe",
                   "size_bytes": 64006112,
                   "size": "61.04 MB",
-                  "download_count": 136565
+                  "download_count": 136567
                 },
                 {
                   "name": "Git-2.47.1.2-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.47.1.windows.2/Git-2.47.1.2-64-bit.exe",
                   "size_bytes": 69096664,
                   "size": "65.90 MB",
-                  "download_count": 4036174
+                  "download_count": 4036358
                 },
                 {
                   "name": "Git-2.47.1.2-arm64.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.47.1.windows.2/Git-2.47.1.2-arm64.exe",
                   "size_bytes": 67166088,
                   "size": "64.05 MB",
-                  "download_count": 5267
+                  "download_count": 5268
                 },
                 {
                   "name": "PortableGit-2.47.1.2-32-bit.7z.exe",
@@ -518218,7 +518214,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.47.1.windows.2/PortableGit-2.47.1.2-64-bit.7z.exe",
                   "size_bytes": 62945640,
                   "size": "60.03 MB",
-                  "download_count": 518458
+                  "download_count": 518613
                 },
                 {
                   "name": "PortableGit-2.47.1.2-arm64.7z.exe",
@@ -518247,14 +518243,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.47.0.windows.2/Git-2.47.0.2-32-bit.exe",
                   "size_bytes": 63786312,
                   "size": "60.83 MB",
-                  "download_count": 88574
+                  "download_count": 88591
                 },
                 {
                   "name": "Git-2.47.0.2-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.47.0.windows.2/Git-2.47.0.2-64-bit.exe",
                   "size_bytes": 68778784,
                   "size": "65.59 MB",
-                  "download_count": 2721526
+                  "download_count": 2721539
                 },
                 {
                   "name": "PortableGit-2.47.0.2-32-bit.7z.exe",
@@ -518268,7 +518264,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.47.0.windows.2/PortableGit-2.47.0.2-64-bit.7z.exe",
                   "size_bytes": 62068112,
                   "size": "59.19 MB",
-                  "download_count": 161407
+                  "download_count": 161409
                 }
               ],
               "source": []
@@ -518361,7 +518357,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.46.1.windows.1/Git-2.46.1-64-bit.exe",
                   "size_bytes": 68339752,
                   "size": "65.17 MB",
-                  "download_count": 751724
+                  "download_count": 751726
                 },
                 {
                   "name": "PortableGit-2.46.1-32-bit.7z.exe",
@@ -518375,7 +518371,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.46.1.windows.1/PortableGit-2.46.1-64-bit.7z.exe",
                   "size_bytes": 61586288,
                   "size": "58.73 MB",
-                  "download_count": 41834
+                  "download_count": 41836
                 }
               ],
               "source": []
@@ -518397,28 +518393,28 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.46.0.windows.1/Git-2.46.0-32-bit.exe",
                   "size_bytes": 63401032,
                   "size": "60.46 MB",
-                  "download_count": 135437
+                  "download_count": 135438
                 },
                 {
                   "name": "Git-2.46.0-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.46.0.windows.1/Git-2.46.0-64-bit.exe",
                   "size_bytes": 68220888,
                   "size": "65.06 MB",
-                  "download_count": 4125714
+                  "download_count": 4125781
                 },
                 {
                   "name": "PortableGit-2.46.0-32-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.46.0.windows.1/PortableGit-2.46.0-32-bit.7z.exe",
                   "size_bytes": 58923744,
                   "size": "56.19 MB",
-                  "download_count": 487029
+                  "download_count": 487041
                 },
                 {
                   "name": "PortableGit-2.46.0-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.46.0.windows.1/PortableGit-2.46.0-64-bit.7z.exe",
                   "size_bytes": 61419624,
                   "size": "58.57 MB",
-                  "download_count": 257960
+                  "download_count": 257967
                 }
               ],
               "source": []
@@ -518504,14 +518500,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.45.1.windows.1/Git-2.45.1-32-bit.exe",
                   "size_bytes": 63147736,
                   "size": "60.22 MB",
-                  "download_count": 69771
+                  "download_count": 69772
                 },
                 {
                   "name": "Git-2.45.1-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.45.1.windows.1/Git-2.45.1-64-bit.exe",
                   "size_bytes": 67843632,
                   "size": "64.70 MB",
-                  "download_count": 10963114
+                  "download_count": 10965397
                 },
                 {
                   "name": "Git-Windows-Minimal.2.45.1.nupkg",
@@ -518532,7 +518528,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.45.1.windows.1/PKGBUILD.v2.45.1.windows.1",
                   "size_bytes": 10027,
                   "size": "9.79 KB",
-                  "download_count": 1041
+                  "download_count": 1042
                 },
                 {
                   "name": "PortableGit-2.45.1-32-bit.7z.exe",
@@ -518546,7 +518542,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.45.1.windows.1/PortableGit-2.45.1-64-bit.7z.exe",
                   "size_bytes": 62747136,
                   "size": "59.84 MB",
-                  "download_count": 109599
+                  "download_count": 109617
                 }
               ],
               "source": []
@@ -518575,7 +518571,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.45.0.windows.1/Git-2.45.0-64-bit.exe",
                   "size_bytes": 67797640,
                   "size": "64.66 MB",
-                  "download_count": 1490251
+                  "download_count": 1490267
                 },
                 {
                   "name": "PortableGit-2.45.0-32-bit.7z.exe",
@@ -518589,7 +518585,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.45.0.windows.1/PortableGit-2.45.0-64-bit.7z.exe",
                   "size_bytes": 62741680,
                   "size": "59.84 MB",
-                  "download_count": 88550
+                  "download_count": 88554
                 }
               ],
               "source": []
@@ -518693,7 +518689,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.44.1.windows.1/Git-2.44.1-64-bit.exe",
                   "size_bytes": 65366728,
                   "size": "62.34 MB",
-                  "download_count": 283215
+                  "download_count": 283216
                 },
                 {
                   "name": "Git-Windows-Minimal.2.44.1.nupkg",
@@ -518728,7 +518724,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.44.1.windows.1/PortableGit-2.44.1-64-bit.7z.exe",
                   "size_bytes": 61773248,
                   "size": "58.91 MB",
-                  "download_count": 1932
+                  "download_count": 1933
                 }
               ],
               "source": []
@@ -518750,14 +518746,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.44.0.windows.1/Git-2.44.0-32-bit.exe",
                   "size_bytes": 62435528,
                   "size": "59.54 MB",
-                  "download_count": 189896
+                  "download_count": 189898
                 },
                 {
                   "name": "Git-2.44.0-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.44.0.windows.1/Git-2.44.0-64-bit.exe",
                   "size_bytes": 65350776,
                   "size": "62.32 MB",
-                  "download_count": 6709594
+                  "download_count": 6710612
                 },
                 {
                   "name": "PortableGit-2.44.0-32-bit.7z.exe",
@@ -518771,7 +518767,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.44.0.windows.1/PortableGit-2.44.0-64-bit.7z.exe",
                   "size_bytes": 61765416,
                   "size": "58.90 MB",
-                  "download_count": 330834
+                  "download_count": 330881
                 }
               ],
               "source": []
@@ -518975,21 +518971,21 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.43.0.windows.1/Git-2.43.0-64-bit.exe",
                   "size_bytes": 60868040,
                   "size": "58.05 MB",
-                  "download_count": 7167525
+                  "download_count": 7168330
                 },
                 {
                   "name": "PortableGit-2.43.0-32-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.43.0.windows.1/PortableGit-2.43.0-32-bit.7z.exe",
                   "size_bytes": 57474808,
                   "size": "54.81 MB",
-                  "download_count": 431790
+                  "download_count": 431792
                 },
                 {
                   "name": "PortableGit-2.43.0-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.43.0.windows.1/PortableGit-2.43.0-64-bit.7z.exe",
                   "size_bytes": 56424944,
                   "size": "53.81 MB",
-                  "download_count": 579317
+                  "download_count": 581847
                 }
               ],
               "source": []
@@ -519111,28 +519107,28 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.42.0.windows.2/Git-2.42.0.2-32-bit.exe",
                   "size_bytes": 61989056,
                   "size": "59.12 MB",
-                  "download_count": 238860
+                  "download_count": 238861
                 },
                 {
                   "name": "Git-2.42.0.2-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.42.0.windows.2/Git-2.42.0.2-64-bit.exe",
                   "size_bytes": 61263968,
                   "size": "58.43 MB",
-                  "download_count": 5791506
+                  "download_count": 5791569
                 },
                 {
                   "name": "PortableGit-2.42.0.2-32-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.42.0.windows.2/PortableGit-2.42.0.2-32-bit.7z.exe",
                   "size_bytes": 58749224,
                   "size": "56.03 MB",
-                  "download_count": 32985
+                  "download_count": 32986
                 },
                 {
                   "name": "PortableGit-2.42.0.2-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.42.0.windows.2/PortableGit-2.42.0.2-64-bit.7z.exe",
                   "size_bytes": 57890920,
                   "size": "55.21 MB",
-                  "download_count": 339228
+                  "download_count": 339231
                 }
               ],
               "source": []
@@ -519236,7 +519232,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.41.0.windows.3/Git-2.41.0.3-64-bit.exe",
                   "size_bytes": 61230448,
                   "size": "58.39 MB",
-                  "download_count": 2928675
+                  "download_count": 2928691
                 },
                 {
                   "name": "PortableGit-2.41.0.3-32-bit.7z.exe",
@@ -519250,7 +519246,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.41.0.windows.3/PortableGit-2.41.0.3-64-bit.7z.exe",
                   "size_bytes": 57718936,
                   "size": "55.05 MB",
-                  "download_count": 141923
+                  "download_count": 141924
                 }
               ],
               "source": []
@@ -519347,14 +519343,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.40.1.windows.1/Git-2.40.1-32-bit.exe",
                   "size_bytes": 53400648,
                   "size": "50.93 MB",
-                  "download_count": 129722
+                  "download_count": 129723
                 },
                 {
                   "name": "Git-2.40.1-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.40.1.windows.1/Git-2.40.1-64-bit.exe",
                   "size_bytes": 53918064,
                   "size": "51.42 MB",
-                  "download_count": 3846406
+                  "download_count": 3846412
                 },
                 {
                   "name": "PortableGit-2.40.1-32-bit.7z.exe",
@@ -519368,7 +519364,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.40.1.windows.1/PortableGit-2.40.1-64-bit.7z.exe",
                   "size_bytes": 49220256,
                   "size": "46.94 MB",
-                  "download_count": 180634
+                  "download_count": 180635
                 }
               ],
               "source": []
@@ -519397,7 +519393,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.40.0.windows.1/Git-2.40.0-64-bit.exe",
                   "size_bytes": 53792928,
                   "size": "51.30 MB",
-                  "download_count": 7990883
+                  "download_count": 7991888
                 },
                 {
                   "name": "PortableGit-2.40.0-32-bit.7z.exe",
@@ -519411,7 +519407,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.40.0.windows.1/PortableGit-2.40.0-64-bit.7z.exe",
                   "size_bytes": 49093544,
                   "size": "46.82 MB",
-                  "download_count": 180034
+                  "download_count": 180036
                 }
               ],
               "source": []
@@ -519508,14 +519504,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.39.2.windows.1/Git-2.39.2-32-bit.exe",
                   "size_bytes": 53132448,
                   "size": "50.67 MB",
-                  "download_count": 140900
+                  "download_count": 140922
                 },
                 {
                   "name": "Git-2.39.2-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.39.2.windows.1/Git-2.39.2-64-bit.exe",
                   "size_bytes": 53002824,
                   "size": "50.55 MB",
-                  "download_count": 4340817
+                  "download_count": 4341081
                 },
                 {
                   "name": "PortableGit-2.39.2-32-bit.7z.exe",
@@ -519529,7 +519525,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.39.2.windows.1/PortableGit-2.39.2-64-bit.7z.exe",
                   "size_bytes": 48383424,
                   "size": "46.14 MB",
-                  "download_count": 124194
+                  "download_count": 124196
                 }
               ],
               "source": []
@@ -519558,21 +519554,21 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.39.1.windows.1/Git-2.39.1-64-bit.exe",
                   "size_bytes": 52998824,
                   "size": "50.54 MB",
-                  "download_count": 4726195
+                  "download_count": 4726236
                 },
                 {
                   "name": "PortableGit-2.39.1-32-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.39.1.windows.1/PortableGit-2.39.1-32-bit.7z.exe",
                   "size_bytes": 48868896,
                   "size": "46.61 MB",
-                  "download_count": 709590
+                  "download_count": 709597
                 },
                 {
                   "name": "PortableGit-2.39.1-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.39.1.windows.1/PortableGit-2.39.1-64-bit.7z.exe",
                   "size_bytes": 48387760,
                   "size": "46.15 MB",
-                  "download_count": 123437
+                  "download_count": 123439
                 }
               ],
               "source": []
@@ -519594,14 +519590,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.39.0.windows.2/Git-2.39.0.2-32-bit.exe",
                   "size_bytes": 53114320,
                   "size": "50.65 MB",
-                  "download_count": 68564
+                  "download_count": 68567
                 },
                 {
                   "name": "Git-2.39.0.2-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.39.0.windows.2/Git-2.39.0.2-64-bit.exe",
                   "size_bytes": 52999992,
                   "size": "50.54 MB",
-                  "download_count": 1557305
+                  "download_count": 1557327
                 },
                 {
                   "name": "PortableGit-2.39.0.2-32-bit.7z.exe",
@@ -519615,7 +519611,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.39.0.windows.2/PortableGit-2.39.0.2-64-bit.7z.exe",
                   "size_bytes": 48373080,
                   "size": "46.13 MB",
-                  "download_count": 96599
+                  "download_count": 96601
                 }
               ],
               "source": []
@@ -519744,7 +519740,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.38.1.windows.1/Git-2.38.1-64-bit.exe",
                   "size_bytes": 53360624,
                   "size": "50.89 MB",
-                  "download_count": 3586822
+                  "download_count": 3586826
                 },
                 {
                   "name": "PortableGit-2.38.1-32-bit.7z.exe",
@@ -519758,7 +519754,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.38.1.windows.1/PortableGit-2.38.1-64-bit.7z.exe",
                   "size_bytes": 48639184,
                   "size": "46.39 MB",
-                  "download_count": 199296
+                  "download_count": 199298
                 }
               ],
               "source": []
@@ -519780,14 +519776,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.38.0.windows.1/Git-2.38.0-32-bit.exe",
                   "size_bytes": 53747688,
                   "size": "51.26 MB",
-                  "download_count": 48419
+                  "download_count": 48420
                 },
                 {
                   "name": "Git-2.38.0-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.38.0.windows.1/Git-2.38.0-64-bit.exe",
                   "size_bytes": 53344368,
                   "size": "50.87 MB",
-                  "download_count": 1205844
+                  "download_count": 1205846
                 },
                 {
                   "name": "PortableGit-2.38.0-32-bit.7z.exe",
@@ -519801,7 +519797,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.38.0.windows.1/PortableGit-2.38.0-64-bit.7z.exe",
                   "size_bytes": 48625448,
                   "size": "46.37 MB",
-                  "download_count": 67125
+                  "download_count": 67128
                 }
               ],
               "source": []
@@ -519930,7 +519926,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.37.3.windows.1/Git-2.37.3-64-bit.exe",
                   "size_bytes": 49375864,
                   "size": "47.09 MB",
-                  "download_count": 2168345
+                  "download_count": 2168350
                 },
                 {
                   "name": "PortableGit-2.37.3-32-bit.7z.exe",
@@ -519944,7 +519940,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.37.3.windows.1/PortableGit-2.37.3-64-bit.7z.exe",
                   "size_bytes": 45498104,
                   "size": "43.39 MB",
-                  "download_count": 130382
+                  "download_count": 130385
                 }
               ],
               "source": []
@@ -519966,14 +519962,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.37.2.windows.2/Git-2.37.2.2-32-bit.exe",
                   "size_bytes": 49850416,
                   "size": "47.54 MB",
-                  "download_count": 51700
+                  "download_count": 51701
                 },
                 {
                   "name": "Git-2.37.2.2-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.37.2.windows.2/Git-2.37.2.2-64-bit.exe",
                   "size_bytes": 49351760,
                   "size": "47.07 MB",
-                  "download_count": 1012887
+                  "download_count": 1012891
                 },
                 {
                   "name": "PortableGit-2.37.2.2-32-bit.7z.exe",
@@ -519987,7 +519983,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.37.2.windows.2/PortableGit-2.37.2.2-64-bit.7z.exe",
                   "size_bytes": 45431960,
                   "size": "43.33 MB",
-                  "download_count": 62217
+                  "download_count": 62219
                 }
               ],
               "source": []
@@ -520016,7 +520012,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.37.1.windows.1/Git-2.37.1-64-bit.exe",
                   "size_bytes": 49381480,
                   "size": "47.09 MB",
-                  "download_count": 2005109
+                  "download_count": 2005125
                 },
                 {
                   "name": "PortableGit-2.37.1-32-bit.7z.exe",
@@ -520030,7 +520026,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.37.1.windows.1/PortableGit-2.37.1-64-bit.7z.exe",
                   "size_bytes": 45440576,
                   "size": "43.34 MB",
-                  "download_count": 97509
+                  "download_count": 97510
                 }
               ],
               "source": []
@@ -520059,7 +520055,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.37.0.windows.1/Git-2.37.0-64-bit.exe",
                   "size_bytes": 49274960,
                   "size": "46.99 MB",
-                  "download_count": 795132
+                  "download_count": 795134
                 },
                 {
                   "name": "PortableGit-2.37.0-32-bit.7z.exe",
@@ -520073,7 +520069,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.37.0.windows.1/PortableGit-2.37.0-64-bit.7z.exe",
                   "size_bytes": 45416024,
                   "size": "43.31 MB",
-                  "download_count": 48145
+                  "download_count": 48147
                 }
               ],
               "source": []
@@ -520227,7 +520223,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.36.1.windows.1/Git-2.36.1-64-bit.exe",
                   "size_bytes": 49638112,
                   "size": "47.34 MB",
-                  "download_count": 2148268
+                  "download_count": 2148269
                 },
                 {
                   "name": "PortableGit-2.36.1-32-bit.7z.exe",
@@ -520241,7 +520237,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.36.1.windows.1/PortableGit-2.36.1-64-bit.7z.exe",
                   "size_bytes": 45568272,
                   "size": "43.46 MB",
-                  "download_count": 141050
+                  "download_count": 141052
                 }
               ],
               "source": []
@@ -520270,21 +520266,21 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.36.0.windows.1/Git-2.36.0-64-bit.exe",
                   "size_bytes": 49371696,
                   "size": "47.08 MB",
-                  "download_count": 1118589
+                  "download_count": 1118593
                 },
                 {
                   "name": "PortableGit-2.36.0-32-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.36.0.windows.1/PortableGit-2.36.0-32-bit.7z.exe",
                   "size_bytes": 45949464,
                   "size": "43.82 MB",
-                  "download_count": 589566
+                  "download_count": 589569
                 },
                 {
                   "name": "PortableGit-2.36.0-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.36.0.windows.1/PortableGit-2.36.0-64-bit.7z.exe",
                   "size_bytes": 45299024,
                   "size": "43.20 MB",
-                  "download_count": 61595
+                  "download_count": 61597
                 }
               ],
               "source": []
@@ -520438,7 +520434,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.35.3.windows.1/Git-2.35.3-64-bit.exe",
                   "size_bytes": 50404984,
                   "size": "48.07 MB",
-                  "download_count": 348833
+                  "download_count": 348837
                 },
                 {
                   "name": "PortableGit-2.35.3-32-bit.7z.exe",
@@ -520452,7 +520448,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.35.3.windows.1/PortableGit-2.35.3-64-bit.7z.exe",
                   "size_bytes": 45902648,
                   "size": "43.78 MB",
-                  "download_count": 21944
+                  "download_count": 21945
                 }
               ],
               "source": []
@@ -520481,7 +520477,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.35.2.windows.1/Git-2.35.2-64-bit.exe",
                   "size_bytes": 50249384,
                   "size": "47.92 MB",
-                  "download_count": 209343
+                  "download_count": 209345
                 },
                 {
                   "name": "PortableGit-2.35.2-32-bit.7z.exe",
@@ -520495,7 +520491,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.35.2.windows.1/PortableGit-2.35.2-64-bit.7z.exe",
                   "size_bytes": 45835304,
                   "size": "43.71 MB",
-                  "download_count": 14912
+                  "download_count": 14913
                 }
               ],
               "source": []
@@ -520524,7 +520520,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.35.1.windows.2/Git-2.35.1.2-64-bit.exe",
                   "size_bytes": 50244992,
                   "size": "47.92 MB",
-                  "download_count": 2763388
+                  "download_count": 2763390
                 },
                 {
                   "name": "PortableGit-2.35.1.2-32-bit.7z.exe",
@@ -520538,7 +520534,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.35.1.windows.2/PortableGit-2.35.1.2-64-bit.7z.exe",
                   "size_bytes": 45835848,
                   "size": "43.71 MB",
-                  "download_count": 200390
+                  "download_count": 200392
                 }
               ],
               "source": []
@@ -520567,21 +520563,21 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.35.0.windows.1/Git-2.35.0-64-bit.exe",
                   "size_bytes": 50252232,
                   "size": "47.92 MB",
-                  "download_count": 332520
+                  "download_count": 332521
                 },
                 {
                   "name": "PortableGit-2.35.0-32-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.35.0.windows.1/PortableGit-2.35.0-32-bit.7z.exe",
                   "size_bytes": 45630704,
                   "size": "43.52 MB",
-                  "download_count": 160183
+                  "download_count": 160192
                 },
                 {
                   "name": "PortableGit-2.35.0-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.35.0.windows.1/PortableGit-2.35.0-64-bit.7z.exe",
                   "size_bytes": 45815360,
                   "size": "43.69 MB",
-                  "download_count": 18821
+                  "download_count": 18822
                 }
               ],
               "source": []
@@ -520785,7 +520781,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.34.1.windows.1/Git-2.34.1-64-bit.exe",
                   "size_bytes": 50403600,
                   "size": "48.07 MB",
-                  "download_count": 2649989
+                  "download_count": 2650030
                 },
                 {
                   "name": "PortableGit-2.34.1-32-bit.7z.exe",
@@ -520799,7 +520795,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.34.1.windows.1/PortableGit-2.34.1-64-bit.7z.exe",
                   "size_bytes": 46160568,
                   "size": "44.02 MB",
-                  "download_count": 125997
+                  "download_count": 125998
                 }
               ],
               "source": []
@@ -520828,7 +520824,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.34.0.windows.1/Git-2.34.0-64-bit.exe",
                   "size_bytes": 50351408,
                   "size": "48.02 MB",
-                  "download_count": 411119
+                  "download_count": 411120
                 },
                 {
                   "name": "PortableGit-2.34.0-32-bit.7z.exe",
@@ -520842,7 +520838,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.34.0.windows.1/PortableGit-2.34.0-64-bit.7z.exe",
                   "size_bytes": 46123912,
                   "size": "43.99 MB",
-                  "download_count": 29829
+                  "download_count": 29833
                 }
               ],
               "source": []
@@ -521046,7 +521042,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.33.1.windows.1/Git-2.33.1-64-bit.exe",
                   "size_bytes": 50186136,
                   "size": "47.86 MB",
-                  "download_count": 2055424
+                  "download_count": 2055426
                 },
                 {
                   "name": "PortableGit-2.33.1-32-bit.7z.exe",
@@ -521060,7 +521056,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.33.1.windows.1/PortableGit-2.33.1-64-bit.7z.exe",
                   "size_bytes": 45975624,
                   "size": "43.85 MB",
-                  "download_count": 68680
+                  "download_count": 68684
                 }
               ],
               "source": []
@@ -521089,7 +521085,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.33.0.windows.2/Git-2.33.0.2-64-bit.exe",
                   "size_bytes": 50101024,
                   "size": "47.78 MB",
-                  "download_count": 3641396
+                  "download_count": 3641404
                 },
                 {
                   "name": "PortableGit-2.33.0.2-32-bit.7z.exe",
@@ -521103,7 +521099,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.33.0.windows.2/PortableGit-2.33.0.2-64-bit.7z.exe",
                   "size_bytes": 46263952,
                   "size": "44.12 MB",
-                  "download_count": 97536
+                  "download_count": 97538
                 }
               ],
               "source": []
@@ -521307,7 +521303,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.32.0.windows.2/Git-2.32.0.2-64-bit.exe",
                   "size_bytes": 49960224,
                   "size": "47.65 MB",
-                  "download_count": 1476707
+                  "download_count": 1476710
                 },
                 {
                   "name": "PortableGit-2.32.0.2-32-bit.7z.exe",
@@ -521321,7 +521317,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.32.0.windows.2/PortableGit-2.32.0.2-64-bit.7z.exe",
                   "size_bytes": 46117488,
                   "size": "43.98 MB",
-                  "download_count": 68259
+                  "download_count": 68260
                 }
               ],
               "source": []
@@ -521525,7 +521521,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.31.1.windows.1/Git-2.31.1-64-bit.exe",
                   "size_bytes": 49871216,
                   "size": "47.56 MB",
-                  "download_count": 2835563
+                  "download_count": 2835568
                 },
                 {
                   "name": "PortableGit-2.31.1-32-bit.7z.exe",
@@ -521539,7 +521535,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.31.1.windows.1/PortableGit-2.31.1-64-bit.7z.exe",
                   "size_bytes": 45170848,
                   "size": "43.08 MB",
-                  "download_count": 113937
+                  "download_count": 113938
                 }
               ],
               "source": []
@@ -521568,7 +521564,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.31.0.windows.1/Git-2.31.0-64-bit.exe",
                   "size_bytes": 50351328,
                   "size": "48.02 MB",
-                  "download_count": 503672
+                  "download_count": 503673
                 },
                 {
                   "name": "PortableGit-2.31.0-32-bit.7z.exe",
@@ -521582,7 +521578,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.31.0.windows.1/PortableGit-2.31.0-64-bit.7z.exe",
                   "size_bytes": 45624384,
                   "size": "43.51 MB",
-                  "download_count": 26154
+                  "download_count": 26156
                 }
               ],
               "source": []
@@ -521793,14 +521789,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.30.2.windows.1/PortableGit-2.30.2-32-bit.7z.exe",
                   "size_bytes": 42780200,
                   "size": "40.80 MB",
-                  "download_count": 596029
+                  "download_count": 596037
                 },
                 {
                   "name": "PortableGit-2.30.2-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.30.2.windows.1/PortableGit-2.30.2-64-bit.7z.exe",
                   "size_bytes": 45246120,
                   "size": "43.15 MB",
-                  "download_count": 18567
+                  "download_count": 18568
                 }
               ],
               "source": []
@@ -521829,7 +521825,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.30.1.windows.1/Git-2.30.1-64-bit.exe",
                   "size_bytes": 48949520,
                   "size": "46.68 MB",
-                  "download_count": 994212
+                  "download_count": 994214
                 },
                 {
                   "name": "PortableGit-2.30.1-32-bit.7z.exe",
@@ -521843,7 +521839,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.30.1.windows.1/PortableGit-2.30.1-64-bit.7z.exe",
                   "size_bytes": 45234256,
                   "size": "43.14 MB",
-                  "download_count": 51532
+                  "download_count": 51533
                 }
               ],
               "source": []
@@ -521886,7 +521882,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.30.0.windows.2/PortableGit-2.30.0.2-64-bit.7z.exe",
                   "size_bytes": 45119472,
                   "size": "43.03 MB",
-                  "download_count": 41715
+                  "download_count": 41716
                 }
               ],
               "source": []
@@ -521954,7 +521950,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.29.2.windows.3/PortableGit-2.29.2.3-64-bit.7z.exe",
                   "size_bytes": 44668568,
                   "size": "42.60 MB",
-                  "download_count": 43312
+                  "download_count": 43316
                 }
               ],
               "source": []
@@ -521997,7 +521993,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.29.1.windows.1/PortableGit-2.29.1-64-bit.7z.exe",
                   "size_bytes": 44540600,
                   "size": "42.48 MB",
-                  "download_count": 15261
+                  "download_count": 15262
                 }
               ],
               "source": []
@@ -522040,7 +522036,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.29.0.windows.1/PortableGit-2.29.0-64-bit.7z.exe",
                   "size_bytes": 44450312,
                   "size": "42.39 MB",
-                  "download_count": 10629
+                  "download_count": 10630
                 }
               ],
               "source": []
@@ -522094,7 +522090,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.28.0.windows.1/Git-2.28.0-64-bit.exe",
                   "size_bytes": 51110112,
                   "size": "48.74 MB",
-                  "download_count": 2743662
+                  "download_count": 2743737
                 },
                 {
                   "name": "PortableGit-2.28.0-32-bit.7z.exe",
@@ -522108,7 +522104,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.28.0.windows.1/PortableGit-2.28.0-64-bit.7z.exe",
                   "size_bytes": 46902448,
                   "size": "44.73 MB",
-                  "download_count": 154672
+                  "download_count": 154673
                 }
               ],
               "source": []
@@ -522176,7 +522172,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.27.0.windows.1/PortableGit-2.27.0-64-bit.7z.exe",
                   "size_bytes": 43803384,
                   "size": "41.77 MB",
-                  "download_count": 88403
+                  "download_count": 88405
                 }
               ],
               "source": []
@@ -522237,14 +522233,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.26.2.windows.1/PortableGit-2.26.2-32-bit.7z.exe",
                   "size_bytes": 42821800,
                   "size": "40.84 MB",
-                  "download_count": 531264
+                  "download_count": 531266
                 },
                 {
                   "name": "PortableGit-2.26.2-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.26.2.windows.1/PortableGit-2.26.2-64-bit.7z.exe",
                   "size_bytes": 43088848,
                   "size": "41.09 MB",
-                  "download_count": 85721
+                  "download_count": 85722
                 }
               ],
               "source": []
@@ -522280,7 +522276,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.26.1.windows.1/PortableGit-2.26.1-64-bit.7z.exe",
                   "size_bytes": 43046736,
                   "size": "41.05 MB",
-                  "download_count": 14896
+                  "download_count": 14897
                 },
                 {
                   "name": "PortableGit-2.26.1-32-bit.7z.exe",
@@ -522309,7 +522305,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.26.0.windows.1/Git-2.26.0-64-bit.exe",
                   "size_bytes": 46669192,
                   "size": "44.51 MB",
-                  "download_count": 889575
+                  "download_count": 889581
                 },
                 {
                   "name": "Git-2.26.0-32-bit.exe",
@@ -522323,7 +522319,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.26.0.windows.1/PortableGit-2.26.0-64-bit.7z.exe",
                   "size_bytes": 43062816,
                   "size": "41.07 MB",
-                  "download_count": 44835
+                  "download_count": 44836
                 },
                 {
                   "name": "PortableGit-2.26.0-32-bit.7z.exe",
@@ -522452,7 +522448,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.25.1.windows.1/Git-2.25.1-64-bit.exe",
                   "size_bytes": 46544904,
                   "size": "44.39 MB",
-                  "download_count": 976817
+                  "download_count": 976819
                 },
                 {
                   "name": "Git-2.25.1-32-bit.exe",
@@ -522466,7 +522462,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.25.1.windows.1/PortableGit-2.25.1-64-bit.7z.exe",
                   "size_bytes": 42992656,
                   "size": "41.00 MB",
-                  "download_count": 61815
+                  "download_count": 61816
                 },
                 {
                   "name": "PortableGit-2.25.1-32-bit.7z.exe",
@@ -522509,7 +522505,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.25.0.windows.1/PortableGit-2.25.0-64-bit.7z.exe",
                   "size_bytes": 43086536,
                   "size": "41.09 MB",
-                  "download_count": 116472
+                  "download_count": 116477
                 },
                 {
                   "name": "PortableGit-2.25.0-32-bit.7z.exe",
@@ -522613,7 +522609,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.24.1.windows.2/Git-2.24.1.2-64-bit.exe",
                   "size_bytes": 48104224,
                   "size": "45.88 MB",
-                  "download_count": 3561680
+                  "download_count": 3561681
                 },
                 {
                   "name": "Git-2.24.1.2-32-bit.exe",
@@ -522627,7 +522623,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.24.1.windows.2/PortableGit-2.24.1.2-64-bit.7z.exe",
                   "size_bytes": 43949832,
                   "size": "41.91 MB",
-                  "download_count": 73702
+                  "download_count": 73713
                 },
                 {
                   "name": "PortableGit-2.24.1.2-32-bit.7z.exe",
@@ -522670,7 +522666,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.24.0.windows.2/PortableGit-2.24.0.2-64-bit.7z.exe",
                   "size_bytes": 43814840,
                   "size": "41.79 MB",
-                  "download_count": 83961
+                  "download_count": 83962
                 },
                 {
                   "name": "PortableGit-2.24.0.2-32-bit.7z.exe",
@@ -522813,7 +522809,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.23.0.windows.1/PortableGit-2.23.0-64-bit.7z.exe",
                   "size_bytes": 43507584,
                   "size": "41.49 MB",
-                  "download_count": 184140
+                  "download_count": 184141
                 },
                 {
                   "name": "PortableGit-2.23.0-32-bit.7z.exe",
@@ -522981,7 +522977,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.22.0.windows.1/PortableGit-2.22.0-64-bit.7z.exe",
                   "size_bytes": 43091984,
                   "size": "41.10 MB",
-                  "download_count": 243374
+                  "download_count": 243375
                 },
                 {
                   "name": "PortableGit-2.22.0-32-bit.7z.exe",
@@ -523110,7 +523106,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.21.0.windows.1/Git-2.21.0-64-bit.exe",
                   "size_bytes": 46327744,
                   "size": "44.18 MB",
-                  "download_count": 7314764
+                  "download_count": 7314769
                 },
                 {
                   "name": "Git-2.21.0-32-bit.exe",
@@ -523124,7 +523120,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.21.0.windows.1/PortableGit-2.21.0-64-bit.7z.exe",
                   "size_bytes": 42491712,
                   "size": "40.52 MB",
-                  "download_count": 546559
+                  "download_count": 546560
                 },
                 {
                   "name": "PortableGit-2.21.0-32-bit.7z.exe",
@@ -523253,7 +523249,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.20.1.windows.1/Git-2.20.1-64-bit.exe",
                   "size_bytes": 45608976,
                   "size": "43.50 MB",
-                  "download_count": 5382116
+                  "download_count": 5382190
                 },
                 {
                   "name": "Git-2.20.1-32-bit.exe",
@@ -523267,7 +523263,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.20.1.windows.1/PortableGit-2.20.1-64-bit.7z.exe",
                   "size_bytes": 42276424,
                   "size": "40.32 MB",
-                  "download_count": 113244
+                  "download_count": 113245
                 },
                 {
                   "name": "PortableGit-2.20.1-32-bit.7z.exe",
@@ -523310,7 +523306,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.20.0.windows.1/PortableGit-2.20.0-64-bit.7z.exe",
                   "size_bytes": 42033024,
                   "size": "40.09 MB",
-                  "download_count": 30347
+                  "download_count": 30348
                 },
                 {
                   "name": "PortableGit-2.20.0-32-bit.7z.exe",
@@ -523464,7 +523460,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.19.1.windows.1/Git-2.19.1-64-bit.exe",
                   "size_bytes": 43450544,
                   "size": "41.44 MB",
-                  "download_count": 3508306
+                  "download_count": 3508307
                 },
                 {
                   "name": "Git-2.19.1-32-bit.exe",
@@ -523478,7 +523474,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.19.1.windows.1/PortableGit-2.19.1-64-bit.7z.exe",
                   "size_bytes": 40263400,
                   "size": "38.40 MB",
-                  "download_count": 90269
+                  "download_count": 90270
                 },
                 {
                   "name": "PortableGit-2.19.1-32-bit.7z.exe",
@@ -523521,7 +523517,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.19.0.windows.1/PortableGit-2.19.0-64-bit.7z.exe",
                   "size_bytes": 40169904,
                   "size": "38.31 MB",
-                  "download_count": 37096
+                  "download_count": 37097
                 },
                 {
                   "name": "PortableGit-2.19.0-32-bit.7z.exe",
@@ -523675,21 +523671,21 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.18.0.windows.1/Git-2.18.0-64-bit.exe",
                   "size_bytes": 41126928,
                   "size": "39.22 MB",
-                  "download_count": 6078745
+                  "download_count": 6078766
                 },
                 {
                   "name": "Git-2.18.0-32-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.18.0.windows.1/Git-2.18.0-32-bit.exe",
                   "size_bytes": 40985096,
                   "size": "39.09 MB",
-                  "download_count": 400601
+                  "download_count": 400602
                 },
                 {
                   "name": "PortableGit-2.18.0-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.18.0.windows.1/PortableGit-2.18.0-64-bit.7z.exe",
                   "size_bytes": 38640192,
                   "size": "36.85 MB",
-                  "download_count": 122308
+                  "download_count": 122309
                 },
                 {
                   "name": "PortableGit-2.18.0-32-bit.7z.exe",
@@ -523857,7 +523853,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.17.1.windows.2/PortableGit-2.17.1.2-64-bit.7z.exe",
                   "size_bytes": 38319560,
                   "size": "36.54 MB",
-                  "download_count": 54025
+                  "download_count": 54026
                 },
                 {
                   "name": "PortableGit-2.17.1.2-32-bit.7z.exe",
@@ -523900,7 +523896,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.17.0.windows.1/PortableGit-2.17.0-64-bit.7z.exe",
                   "size_bytes": 38363304,
                   "size": "36.59 MB",
-                  "download_count": 58260
+                  "download_count": 58261
                 },
                 {
                   "name": "PortableGit-2.17.0-32-bit.7z.exe",
@@ -524032,7 +524028,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.16.3.windows.1/PortableGit-2.16.3-64-bit.7z.exe",
                   "size_bytes": 38280552,
                   "size": "36.51 MB",
-                  "download_count": 5367
+                  "download_count": 5368
                 },
                 {
                   "name": "PortableGit-2.16.3-32-bit.7z.exe",
@@ -524061,7 +524057,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.16.2.windows.1/Git-2.16.2-64-bit.exe",
                   "size_bytes": 39139744,
                   "size": "37.33 MB",
-                  "download_count": 7148846
+                  "download_count": 7148876
                 },
                 {
                   "name": "Git-2.16.2-32-bit.exe",
@@ -524075,7 +524071,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.16.2.windows.1/PortableGit-2.16.2-64-bit.7z.exe",
                   "size_bytes": 37235856,
                   "size": "35.51 MB",
-                  "download_count": 99771
+                  "download_count": 99772
                 },
                 {
                   "name": "PortableGit-2.16.2-32-bit.7z.exe",
@@ -524104,7 +524100,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.16.1.windows.4/Git-2.16.1.4-64-bit.exe",
                   "size_bytes": 39065656,
                   "size": "37.26 MB",
-                  "download_count": 2428929
+                  "download_count": 2428934
                 },
                 {
                   "name": "Git-2.16.1.4-32-bit.exe",
@@ -524118,7 +524114,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.16.1.windows.4/PortableGit-2.16.1.4-64-bit.7z.exe",
                   "size_bytes": 37154720,
                   "size": "35.43 MB",
-                  "download_count": 18442
+                  "download_count": 18443
                 },
                 {
                   "name": "PortableGit-2.16.1.4-32-bit.7z.exe",
@@ -524161,7 +524157,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.16.0.windows.2/PortableGit-2.16.0.2-64-bit.7z.exe",
                   "size_bytes": 38054728,
                   "size": "36.29 MB",
-                  "download_count": 7951
+                  "download_count": 7952
                 },
                 {
                   "name": "PortableGit-2.16.0.2-32-bit.7z.exe",
@@ -524265,7 +524261,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.15.1.windows.2/Git-2.15.1.2-64-bit.exe",
                   "size_bytes": 39912976,
                   "size": "38.06 MB",
-                  "download_count": 2741723
+                  "download_count": 2741724
                 },
                 {
                   "name": "Git-2.15.1.2-32-bit.exe",
@@ -524279,7 +524275,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.15.1.windows.2/PortableGit-2.15.1.2-64-bit.7z.exe",
                   "size_bytes": 37877984,
                   "size": "36.12 MB",
-                  "download_count": 66445
+                  "download_count": 66447
                 },
                 {
                   "name": "PortableGit-2.15.1.2-32-bit.7z.exe",
@@ -524322,7 +524318,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.15.0.windows.1/PortableGit-2.15.0-64-bit.7z.exe",
                   "size_bytes": 36206528,
                   "size": "34.53 MB",
-                  "download_count": 47699
+                  "download_count": 47700
                 },
                 {
                   "name": "PortableGit-2.15.0-32-bit.7z.exe",
@@ -524440,7 +524436,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.14.3.windows.1/PortableGit-2.14.3-64-bit.7z.exe",
                   "size_bytes": 36207208,
                   "size": "34.53 MB",
-                  "download_count": 14989
+                  "download_count": 14990
                 },
                 {
                   "name": "PortableGit-2.14.3-32-bit.7z.exe",
@@ -524483,7 +524479,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.14.2.windows.3/PortableGit-2.14.2.3-64-bit.7z.exe",
                   "size_bytes": 36101824,
                   "size": "34.43 MB",
-                  "download_count": 29770
+                  "download_count": 29771
                 },
                 {
                   "name": "PortableGit-2.14.2.3-32-bit.7z.exe",
@@ -524526,14 +524522,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.14.1.windows.1/PortableGit-2.14.1-32-bit.7z.exe",
                   "size_bytes": 35477168,
                   "size": "33.83 MB",
-                  "download_count": 19283
+                  "download_count": 19284
                 },
                 {
                   "name": "PortableGit-2.14.1-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.14.1.windows.1/PortableGit-2.14.1-64-bit.7z.exe",
                   "size_bytes": 35433672,
                   "size": "33.79 MB",
-                  "download_count": 69734
+                  "download_count": 69736
                 }
               ],
               "source": []
@@ -524576,7 +524572,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.14.0.windows.2/PortableGit-2.14.0.2-64-bit.7z.exe",
                   "size_bytes": 36872320,
                   "size": "35.16 MB",
-                  "download_count": 6318
+                  "download_count": 6319
                 }
               ],
               "source": []
@@ -524719,7 +524715,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.13.3.windows.1/PortableGit-2.13.3-64-bit.7z.exe",
                   "size_bytes": 36892784,
                   "size": "35.18 MB",
-                  "download_count": 44327
+                  "download_count": 44328
                 }
               ],
               "source": []
@@ -524762,7 +524758,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.13.2.windows.1/PortableGit-2.13.2-64-bit.7z.exe",
                   "size_bytes": 36722488,
                   "size": "35.02 MB",
-                  "download_count": 21272
+                  "download_count": 21273
                 }
               ],
               "source": []
@@ -524805,7 +524801,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.13.1.windows.2/PortableGit-2.13.1.2-64-bit.7z.exe",
                   "size_bytes": 36626360,
                   "size": "34.93 MB",
-                  "download_count": 13763
+                  "download_count": 13764
                 }
               ],
               "source": []
@@ -524848,7 +524844,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.13.0.windows.1/PortableGit-2.13.0-64-bit.7z.exe",
                   "size_bytes": 35386504,
                   "size": "33.75 MB",
-                  "download_count": 41736
+                  "download_count": 41737
                 }
               ],
               "source": []
@@ -524966,7 +524962,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.12.2.windows.2/PortableGit-2.12.2.2-64-bit.7z.exe",
                   "size_bytes": 35015800,
                   "size": "33.39 MB",
-                  "download_count": 53493
+                  "download_count": 53494
                 }
               ],
               "source": []
@@ -525009,7 +525005,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.12.1.windows.1/PortableGit-2.12.1-64-bit.7z.exe",
                   "size_bytes": 34921208,
                   "size": "33.30 MB",
-                  "download_count": 38463
+                  "download_count": 38464
                 }
               ],
               "source": []
@@ -525038,7 +525034,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.12.0.windows.1/Git-2.12.0-64-bit.exe",
                   "size_bytes": 34827024,
                   "size": "33.21 MB",
-                  "download_count": 2183452
+                  "download_count": 2183453
                 },
                 {
                   "name": "PortableGit-2.12.0-32-bit.7z.exe",
@@ -525052,7 +525048,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.12.0.windows.1/PortableGit-2.12.0-64-bit.7z.exe",
                   "size_bytes": 32538592,
                   "size": "31.03 MB",
-                  "download_count": 30153
+                  "download_count": 30154
                 }
               ],
               "source": []
@@ -525170,7 +525166,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.11.1.windows.1/PortableGit-2.11.1-64-bit.7z.exe",
                   "size_bytes": 32471536,
                   "size": "30.97 MB",
-                  "download_count": 32268
+                  "download_count": 32269
                 }
               ],
               "source": []
@@ -525213,7 +525209,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.11.0.windows.3/PortableGit-2.11.0.3-64-bit.7z.exe",
                   "size_bytes": 32085744,
                   "size": "30.60 MB",
-                  "download_count": 18294
+                  "download_count": 18295
                 }
               ],
               "source": []
@@ -525331,7 +525327,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.10.2.windows.1/PortableGit-2.10.2-64-bit.7z.exe",
                   "size_bytes": 32194328,
                   "size": "30.70 MB",
-                  "download_count": 27190
+                  "download_count": 27191
                 }
               ],
               "source": []
@@ -525353,14 +525349,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.10.1.windows.1/Git-2.10.1-32-bit.exe",
                   "size_bytes": 33001392,
                   "size": "31.47 MB",
-                  "download_count": 432649
+                  "download_count": 432651
                 },
                 {
                   "name": "Git-2.10.1-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.10.1.windows.1/Git-2.10.1-64-bit.exe",
                   "size_bytes": 33075016,
                   "size": "31.54 MB",
-                  "download_count": 5163429
+                  "download_count": 5163434
                 },
                 {
                   "name": "PortableGit-2.10.1-32-bit.7z.exe",
@@ -525374,7 +525370,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.10.1.windows.1/PortableGit-2.10.1-64-bit.7z.exe",
                   "size_bytes": 31004144,
                   "size": "29.57 MB",
-                  "download_count": 140210
+                  "download_count": 140211
                 }
               ],
               "source": []
@@ -525396,14 +525392,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.10.0.windows.1/Git-2.10.0-32-bit.exe",
                   "size_bytes": 32980760,
                   "size": "31.45 MB",
-                  "download_count": 221977
+                  "download_count": 221980
                 },
                 {
                   "name": "Git-2.10.0-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.10.0.windows.1/Git-2.10.0-64-bit.exe",
                   "size_bytes": 33049944,
                   "size": "31.52 MB",
-                  "download_count": 1207434
+                  "download_count": 1207436
                 },
                 {
                   "name": "PortableGit-2.10.0-32-bit.7z.exe",
@@ -525417,7 +525413,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.10.0.windows.1/PortableGit-2.10.0-64-bit.7z.exe",
                   "size_bytes": 30865976,
                   "size": "29.44 MB",
-                  "download_count": 34660
+                  "download_count": 34661
                 }
               ],
               "source": []
@@ -525489,14 +525485,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.9.3.windows.2/Git-2.9.3.2-32-bit.exe",
                   "size_bytes": 32877536,
                   "size": "31.35 MB",
-                  "download_count": 40591
+                  "download_count": 40592
                 },
                 {
                   "name": "Git-2.9.3.2-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.9.3.windows.2/Git-2.9.3.2-64-bit.exe",
                   "size_bytes": 32948104,
                   "size": "31.42 MB",
-                  "download_count": 225450
+                  "download_count": 225451
                 },
                 {
                   "name": "PortableGit-2.9.3.2-32-bit.7z.exe",
@@ -525510,7 +525506,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.9.3.windows.2/PortableGit-2.9.3.2-64-bit.7z.exe",
                   "size_bytes": 30803488,
                   "size": "29.38 MB",
-                  "download_count": 7907
+                  "download_count": 7908
                 }
               ],
               "source": []
@@ -525532,14 +525528,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.9.2.windows.1/Git-2.9.2-32-bit.exe",
                   "size_bytes": 32612160,
                   "size": "31.10 MB",
-                  "download_count": 262623
+                  "download_count": 262624
                 },
                 {
                   "name": "Git-2.9.2-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.9.2.windows.1/Git-2.9.2-64-bit.exe",
                   "size_bytes": 32729472,
                   "size": "31.21 MB",
-                  "download_count": 3449688
+                  "download_count": 3449689
                 },
                 {
                   "name": "PortableGit-2.9.2-32-bit.7z.exe",
@@ -525553,7 +525549,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.9.2.windows.1/PortableGit-2.9.2-64-bit.7z.exe",
                   "size_bytes": 30531872,
                   "size": "29.12 MB",
-                  "download_count": 27117
+                  "download_count": 27118
                 }
               ],
               "source": []
@@ -525600,14 +525596,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.9.0.windows.1/Git-2.9.0-32-bit.exe",
                   "size_bytes": 31580656,
                   "size": "30.12 MB",
-                  "download_count": 158724
+                  "download_count": 158725
                 },
                 {
                   "name": "Git-2.9.0-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.9.0.windows.1/Git-2.9.0-64-bit.exe",
                   "size_bytes": 31502824,
                   "size": "30.04 MB",
-                  "download_count": 1535696
+                  "download_count": 1535697
                 },
                 {
                   "name": "PortableGit-2.9.0-32-bit.7z.exe",
@@ -525621,7 +525617,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.9.0.windows.1/PortableGit-2.9.0-64-bit.7z.exe",
                   "size_bytes": 30447888,
                   "size": "29.04 MB",
-                  "download_count": 31777
+                  "download_count": 31778
                 }
               ],
               "source": []
@@ -525714,7 +525710,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.8.4.windows.1/PortableGit-2.8.4-64-bit.7z.exe",
                   "size_bytes": 30176912,
                   "size": "28.78 MB",
-                  "download_count": 7643
+                  "download_count": 7644
                 }
               ],
               "source": []
@@ -525757,7 +525753,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.8.3.windows.1/PortableGit-2.8.3-64-bit.7z.exe",
                   "size_bytes": 30161784,
                   "size": "28.76 MB",
-                  "download_count": 16882
+                  "download_count": 16883
                 }
               ],
               "source": []
@@ -525800,7 +525796,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.8.2.windows.1/PortableGit-2.8.2-64-bit.7z.exe",
                   "size_bytes": 30107904,
                   "size": "28.71 MB",
-                  "download_count": 17513
+                  "download_count": 17514
                 }
               ],
               "source": []
@@ -525829,7 +525825,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.8.1.windows.1/Git-2.8.1-64-bit.exe",
                   "size_bytes": 31168480,
                   "size": "29.72 MB",
-                  "download_count": 4136786
+                  "download_count": 4136789
                 },
                 {
                   "name": "PortableGit-2.8.1-32-bit.7z.exe",
@@ -525843,7 +525839,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.8.1.windows.1/PortableGit-2.8.1-64-bit.7z.exe",
                   "size_bytes": 30090960,
                   "size": "28.70 MB",
-                  "download_count": 65768
+                  "download_count": 65769
                 }
               ],
               "source": []
@@ -525886,7 +525882,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.8.0.windows.1/PortableGit-2.8.0-64-bit.7z.exe",
                   "size_bytes": 30099992,
                   "size": "28.71 MB",
-                  "download_count": 9412
+                  "download_count": 9413
                 }
               ],
               "source": []
@@ -525958,14 +525954,14 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.7.4.windows.1/Git-2.7.4-32-bit.exe",
                   "size_bytes": 31056936,
                   "size": "29.62 MB",
-                  "download_count": 62801
+                  "download_count": 62802
                 },
                 {
                   "name": "Git-2.7.4-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.7.4.windows.1/Git-2.7.4-64-bit.exe",
                   "size_bytes": 31115192,
                   "size": "29.67 MB",
-                  "download_count": 426903
+                  "download_count": 426904
                 },
                 {
                   "name": "PortableGit-2.7.4-32-bit.7z.exe",
@@ -525979,7 +525975,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.7.4.windows.1/PortableGit-2.7.4-64-bit.7z.exe",
                   "size_bytes": 30044248,
                   "size": "28.65 MB",
-                  "download_count": 15635
+                  "download_count": 15636
                 }
               ],
               "source": []
@@ -526022,7 +526018,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.7.3.windows.1/PortableGit-2.7.3-64-bit.7z.exe",
                   "size_bytes": 30039280,
                   "size": "28.65 MB",
-                  "download_count": 4524
+                  "download_count": 4525
                 }
               ],
               "source": []
@@ -526065,7 +526061,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.7.2.windows.1/PortableGit-2.7.2-64-bit.7z.exe",
                   "size_bytes": 29719016,
                   "size": "28.34 MB",
-                  "download_count": 26050
+                  "download_count": 26051
                 }
               ],
               "source": []
@@ -526108,7 +526104,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.7.1.windows.2/PortableGit-2.7.1.2-64-bit.7z.exe",
                   "size_bytes": 29671376,
                   "size": "28.30 MB",
-                  "download_count": 10385
+                  "download_count": 10386
                 }
               ],
               "source": []
@@ -526151,7 +526147,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.7.0.windows.2/PortableGit-2.7.0.2-64-bit.7z.exe",
                   "size_bytes": 29674392,
                   "size": "28.30 MB",
-                  "download_count": 4470
+                  "download_count": 4471
                 }
               ],
               "source": []
@@ -526248,28 +526244,28 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.6.4.windows.1/Git-2.6.4-32-bit.exe",
                   "size_bytes": 30328904,
                   "size": "28.92 MB",
-                  "download_count": 98995
+                  "download_count": 98996
                 },
                 {
                   "name": "Git-2.6.4-64-bit.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.6.4.windows.1/Git-2.6.4-64-bit.exe",
                   "size_bytes": 30616504,
                   "size": "29.20 MB",
-                  "download_count": 939053
+                  "download_count": 939055
                 },
                 {
                   "name": "PortableGit-2.6.4-32-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.6.4.windows.1/PortableGit-2.6.4-32-bit.7z.exe",
                   "size_bytes": 29334128,
                   "size": "27.98 MB",
-                  "download_count": 8781
+                  "download_count": 8782
                 },
                 {
                   "name": "PortableGit-2.6.4-64-bit.7z.exe",
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.6.4.windows.1/PortableGit-2.6.4-64-bit.7z.exe",
                   "size_bytes": 29538936,
                   "size": "28.17 MB",
-                  "download_count": 19683
+                  "download_count": 19685
                 }
               ],
               "source": []
@@ -526312,7 +526308,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.6.3.windows.1/PortableGit-2.6.3-64-bit.7z.exe",
                   "size_bytes": 29534824,
                   "size": "28.17 MB",
-                  "download_count": 84111
+                  "download_count": 84112
                 }
               ],
               "source": []
@@ -526355,7 +526351,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.6.2.windows.1/PortableGit-2.6.2-64-bit.7z.exe",
                   "size_bytes": 29438528,
                   "size": "28.07 MB",
-                  "download_count": 50837
+                  "download_count": 50838
                 }
               ],
               "source": []
@@ -526384,7 +526380,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.6.1.windows.1/Git-2.6.1-64-bit.exe",
                   "size_bytes": 32105216,
                   "size": "30.62 MB",
-                  "download_count": 404652
+                  "download_count": 404653
                 },
                 {
                   "name": "PortableGit-2.6.1-32-bit.7z.exe",
@@ -526398,7 +526394,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.6.1.windows.1/PortableGit-2.6.1-64-bit.7z.exe",
                   "size_bytes": 29434504,
                   "size": "28.07 MB",
-                  "download_count": 16317
+                  "download_count": 16318
                 }
               ],
               "source": []
@@ -526441,7 +526437,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.6.0.windows.1/PortableGit-2.6.0-64-bit.7z.exe",
                   "size_bytes": 29380944,
                   "size": "28.02 MB",
-                  "download_count": 6633
+                  "download_count": 6634
                 }
               ],
               "source": []
@@ -526559,7 +526555,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.5.3.windows.1/PortableGit-2.5.3-64-bit.7z.exe",
                   "size_bytes": 29330400,
                   "size": "27.97 MB",
-                  "download_count": 11489
+                  "download_count": 11490
                 }
               ],
               "source": []
@@ -526602,7 +526598,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.5.2.windows.2/PortableGit-2.5.2.2-64-bit.7z.exe",
                   "size_bytes": 28395568,
                   "size": "27.08 MB",
-                  "download_count": 6900
+                  "download_count": 6901
                 }
               ],
               "source": []
@@ -526645,7 +526641,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.5.1.windows.1/PortableGit-2.5.1-64-bit.7z.exe",
                   "size_bytes": 28348472,
                   "size": "27.04 MB",
-                  "download_count": 14256
+                  "download_count": 14257
                 }
               ],
               "source": []
@@ -526688,7 +526684,7 @@
                   "download_url": "https://github.com/git-for-windows/git/releases/download/v2.5.0.windows.1/PortableGit-2.5.0-64-bit.7z.exe",
                   "size_bytes": 28275064,
                   "size": "26.97 MB",
-                  "download_count": 15385
+                  "download_count": 15386
                 }
               ],
               "source": []
@@ -529798,7 +529794,7 @@
         "total_versions": 413,
         "download_page": "https://git-scm.com/downloads",
         "windows_builds_source": "https://github.com/git-for-windows/git",
-        "fetched_at": "2026-12-30T04:16:48.490Z"
+        "fetched_at": "2026-12-30T13:29:19.392Z"
       }
     }
   }
