@@ -1,6 +1,6 @@
 # Software Versions
 
-> Last updated: 2026-12-30T13:26:14.404Z
+> Last updated: 2026-12-30T23:06:24.880Z
 > Max versions tracked per software: undefined
 
 ## Languages
@@ -8,7 +8,7 @@
 | Software | Latest Version | Total Versions | Downloads |
 |----------|----------------|----------------|----------|
 | PHP | 8.6.1 | 566 | [Website](https://www.php.net) |
-| Node.js | 27.0.0-alpha.0.5.0 | 893 | [Website](https://nodejs.org) |
+| Node.js | 27.0.0-alpha.0.6.0 | 894 | [Website](https://nodejs.org) |
 | Go | 1.28rc1 | 374 | [Website](https://go.dev) |
 | Python | 3.15.3 | 276 | [Website](https://www.python.org) |
 | Ruby | 3.4.13 | 174 | [Website](https://www.ruby-lang.org) |
@@ -41,7 +41,7 @@
 | Composer | 2.11.4 | 235 | [Website](https://getcomposer.org) |
 | npm | 12.2.3 | 967 | [Website](https://www.npmjs.com) |
 | Yarn | 2019-08-16 | 74 | [Website](https://yarnpkg.com) |
-| pnpm | 12.31.0 | 910 | [Website](https://pnpm.io) |
+| pnpm | 12.31.0 | 912 | [Website](https://pnpm.io) |
 | Bun | bun-v0.8.1 | 220 | [Website](https://bun.sh) |
 
 ## Frameworks
@@ -53,7 +53,7 @@
 | Nuxt | 4.7.1 | 213 | [Website](https://nuxt.com) |
 | Vue.js | 3.5.48 | 167 | [Website](https://vuejs.org) |
 | React | 19.3.1 | 132 | [Website](https://react.dev) |
-| Svelte | svelte@5.63.1 | 387 | [Website](https://svelte.dev) |
+| Svelte | svelte@5.64.0 | 388 | [Website](https://svelte.dev) |
 
 ## DevOps
 
